@@ -57,3 +57,6 @@
 - Try out EXACT coding
 - Use procedural content generation
   - grammer (Chapter 3, [tracery](https://github.com/galaxykate/tracery))
+- Map generation
+  - https://www.redblobgames.com/
+  - https://watabou.itch.io/
