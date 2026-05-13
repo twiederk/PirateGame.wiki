@@ -6,7 +6,9 @@
 
 # Specs
 - Ship sails on sea between island and land
+- Ships battle with other ships
 - Ships needs a crew, sails, armory (cannons)
+- Ships can enter locations to upgrade, recharge, repair and check for quests
 
 
 ## Battle
@@ -44,6 +46,7 @@
 - Fortress
 - City
 - Treasue Island
+- Library
 
 ## Quests
 - Find treasure maps which lead to treasure islands
