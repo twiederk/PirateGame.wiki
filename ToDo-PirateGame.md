@@ -9,12 +9,12 @@
 
 
 # To-Dos
-* Create Godot project
 * Setup directory structure
-* Copy procedual world generation scenes from tutorial
+* Delete unused code from tutorial
 * Fix debugger warnings
 * Fix magic numbers
 * Watch tutorial about terrains
+
 
 
 # Ideas
