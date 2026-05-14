@@ -6,6 +6,7 @@
 * Use own terrains from other games
 * Use different seed for every world generation
 * Add start menu
+* Create claude structure and files
 
 
 # Now
