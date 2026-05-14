@@ -8,6 +8,8 @@
 * Create claude structure and files
 * Add GUT for tests
 * Add screenshot to `README.md`
+* Startup takes long maybe generation of noise is the reason
+* How large must the noise texture be?
 
 
 
