@@ -1,4 +1,8 @@
 # New
+* Find starting zoom or better proper resolution
+* Add overview map
+* Add treasure
+* Add borders that player can't leave map 
 * Zoom in and out by pressing a key
 * Watch tutorial about terrains
 * Delete unused code from tutorial
