@@ -7,6 +7,7 @@
 * Use different seed for every world generation
 * Add start menu
 * Create claude structure and files
+* Add GUT for tests
 
 
 # Now
