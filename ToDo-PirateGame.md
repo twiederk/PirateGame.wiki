@@ -3,7 +3,7 @@
 ## Business
 * [x] Use different seed for every world generation
 * [x] Support arrow key for movement
-* [ ] Add quit game feature
+* [x] Add quit game feature
 
 
 
