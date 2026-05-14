@@ -2,8 +2,8 @@
 
 ## Business
 * [x] Add procedual world generation from tutorial
-* [ ] Display version number
-* [ ] Use full screen exclusive mode
+* [x] Display version number
+* [x] Use fullscreen exclusive mode
 
 
 ## Technical
