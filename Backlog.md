@@ -1,4 +1,5 @@
 # New
+* Remove -width/2 and width/2 in loop
 * Find starting zoom or better proper resolution
 * Add overview map
 * Add treasure
