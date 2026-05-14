@@ -14,6 +14,8 @@
 * Watch tutorial about terrains
 * Support arrow key for movement
 * Display version number
+* Add DoD and DoR
+* Release version 0.1.0
 
 
 
