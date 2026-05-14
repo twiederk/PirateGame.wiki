@@ -1,4 +1,5 @@
 # New
+* Zoom in and out by pressing a key
 * Watch tutorial about terrains
 * Delete unused code from tutorial
 * Fix magic numbers in `proc_gen_world.gd`
