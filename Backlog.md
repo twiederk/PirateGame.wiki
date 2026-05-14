@@ -8,7 +8,7 @@
 * Add start menu
 * Create claude structure and files
 * Add GUT for tests
-
+* Add screenshot to `README.md`
 
 # Now
 
