@@ -9,12 +9,11 @@
 
 
 # To-Dos
-* Setup directory structure
 * Delete unused code from tutorial
-* Fix debugger warnings
 * Fix magic numbers
 * Watch tutorial about terrains
 * Support arrow key for movement
+* Display version number
 
 
 
