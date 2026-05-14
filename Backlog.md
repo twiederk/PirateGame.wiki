@@ -60,3 +60,6 @@
 - Map generation
   - https://www.redblobgames.com/
   - https://watabou.itch.io/
+  - Procedural Maps with Multiple Biomes
+  - Godot 4 TileMap Terrains & Autotiling
+  - [Godot 4 TileMap Tutorial Playlist](https://www.youtube.com/watch?v=G6TC6ukmSc4&list=PLqd33NMgrBvMHDiiLru9MmaPjaXZiqnTr)
