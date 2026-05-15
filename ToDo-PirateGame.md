@@ -3,7 +3,7 @@
 ## Business
 * [x] Enable y-sort
 * [x] Add collision to terrain
-* [ ] Zoom in and out by pressing a key
+* [x] Zoom in and out by pressing a key
 * [ ] Add borders that player can't leave map 
 
 
