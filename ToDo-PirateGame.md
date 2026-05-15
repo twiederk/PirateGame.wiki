@@ -16,5 +16,5 @@
 
 
 # To-Dos
-
-
+* Add borders that player can't leave map 
+* Publish new release
