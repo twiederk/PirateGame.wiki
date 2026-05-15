@@ -11,7 +11,7 @@
 
 ## Technical
 * [x] Delete unused code from tutorial
-* [ ] Remove -width/2 and width/2 in loop
+* [x] Remove -width/2 and width/2 in loop
 
 
 
