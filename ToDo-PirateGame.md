@@ -4,7 +4,7 @@
 * [x] Enable y-sort
 * [x] Add collision to terrain
 * [x] Zoom in and out by pressing a key
-* [ ] Add borders that player can't leave map 
+* [x] Add borders that player can't leave map 
 
 
 
