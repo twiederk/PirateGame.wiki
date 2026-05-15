@@ -4,7 +4,6 @@
 * Add treasure
 * Fix magic numbers in `proc_gen_world.gd`
 * Use own terrains from other games
-* Add collision to terrain
 * Add start menu
 * Create claude structure and files
 * Add GUT for tests
