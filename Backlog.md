@@ -1,4 +1,7 @@
 # New
+* Ensure that start position of player is on land
+* Add boat that player can join to travel on water
+* Add collision of player and water
 * Find starting zoom or better proper resolution
 * Add overview map
 * Add treasure
