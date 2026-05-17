@@ -8,9 +8,9 @@
 
 
 ## Technical
-* Check of ground_2_layer is used
+* [x] Check of ground_2_layer is used
+* [x] Extract placement of tiles to separate place funtions
 * Fix magic numbers in `proc_gen_world.gd`
-* Extract placement of tiles to separate place funtions
 * Create separate scene for tilemap
 
 
