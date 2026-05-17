@@ -4,6 +4,7 @@
 * Create spritesheet for ship
 * Add appliction icon
 * Add habor to buy a ship
+* Watch [video](https://www.youtube.com/watch?v=Z873B_KYULM) about Pirates from Sid Meier
 
 
 
