@@ -2,16 +2,9 @@
 
 
 # Now
-* Check of ground_2_layer is used
-* Find starting zoom or better proper resolution
 * Startup takes long maybe generation of noise is the reason
 * How large must the noise texture be?
-* Ensure that start position of player is on land
 * Add boat that player can join to travel on water
-* Add collision of player and water
-* Fix magic numbers in `proc_gen_world.gd`
-* Extract placement of tiles to separate place funtions
-* Create separate scene for tilemap
 
 
 # Next
