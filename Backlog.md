@@ -2,7 +2,7 @@
 * What makes fun in the game
   * Explore
   * ???
-* Big: player can leave map
+* Bug: player can leave map
 * Bug: Starting position in cliff
 * Bug: Starting position in tree
 * Create spritesheet for ship
