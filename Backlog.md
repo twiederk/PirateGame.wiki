@@ -1,10 +1,10 @@
 # New
-* The collision sprite of the boad doesn't match the sprite of the player
-* Bug: When coast is north the player can't disembark ship
 
 
 
 # Now
+* The collision sprite of the boad doesn't match the sprite of the player
+* Bug: When coast is north the player can't disembark ship
 * Improve coast. Draw water under sand (coast), but don't collide with it OR draw sand on water tileset image
 * Display zoom setting
 * Add key to set zoom back to 100%
