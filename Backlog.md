@@ -3,7 +3,6 @@
 
 
 # Now
-* Add boat that player can join to travel on water
 * Improve coast. Draw water under sand (coast), but don't collide with it OR draw sand on water tileset image
 * Display zoom setting
 * Add key to set zoom back to 100%
