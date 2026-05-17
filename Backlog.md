@@ -1,4 +1,5 @@
 # New
+* Improve coast. Draw water under sand (coast), but don't collide with it OR draw sand on water tileset image
 
 
 # Now
