@@ -1,4 +1,7 @@
 # New
+* What makes fun in the game
+  * Explore
+  * ???
 * Big: player can leave map
 * Bug: Starting position in cliff
 * Bug: Starting position in tree
