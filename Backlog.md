@@ -1,6 +1,7 @@
 # New
 * Bug: Starting position in cliff
 * Bug: Starting position in tree
+* Create spritesheet for ship
 
 
 
