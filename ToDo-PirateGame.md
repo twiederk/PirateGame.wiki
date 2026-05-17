@@ -3,7 +3,7 @@
 ## Business
 * [ ] Find starting zoom or better proper resolution
 * [x] Ensure that start position of player is on land
-* [ ] Add collision of player and water
+* [x] Add collision of player and water
 
 
 
