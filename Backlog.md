@@ -6,7 +6,10 @@
 * Improve coast. Draw water under sand (coast), but don't collide with it OR draw sand on water tileset image
 
 
+
 # Now
+* Fix magic numbers in `proc_gen_world.gd`
+* Create separate scene for tilemap
 * Startup takes long maybe generation of noise is the reason
 * How large must the noise texture be?
 * Add boat that player can join to travel on water
