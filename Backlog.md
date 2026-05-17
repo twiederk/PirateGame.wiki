@@ -1,4 +1,5 @@
 # New
+* Big: player can leave map
 * Bug: Starting position in cliff
 * Bug: Starting position in tree
 * Create spritesheet for ship
