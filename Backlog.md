@@ -1,4 +1,6 @@
 # New
+* The collision sprite of the boad doesn't match the sprite of the player
+* Bug: When coast is north the player can't disembark ship
 
 
 
