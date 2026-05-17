@@ -2,6 +2,8 @@
 * Bug: Starting position in cliff
 * Bug: Starting position in tree
 * Create spritesheet for ship
+* Add appliction icon
+* Add habor to buy a ship
 
 
 
