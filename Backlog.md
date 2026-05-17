@@ -1,4 +1,7 @@
 # New
+* Display zoom setting
+* Add key to set zoom back to 100%
+* Set zoom limits
 * Bug: Player can leave screen if land reaches to lower (south) border, maybe same is possible for right (east)
 * Improve coast. Draw water under sand (coast), but don't collide with it OR draw sand on water tileset image
 
