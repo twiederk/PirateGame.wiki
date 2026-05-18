@@ -8,6 +8,7 @@
   * Explore map => more intresting map, treasure, cities, ancient sites, lost places
   * Make money by trading between cities => implement trading
   * Battles => implement battle system (land and water)
+  * Promotion => new titles
 
 
 # Next
