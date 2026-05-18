@@ -5,8 +5,9 @@
 * Create spritesheet for ship
 * What makes fun in the game
   * Get inspiration form Pirates from Sid Meier, Heart of Africa (c64) and Gold of the Americans
-  * Explore
-  * ???
+  * Explore map => more intresting map, treasure, cities, ancient sites, lost places
+  * Make money by trading between cities => implement trading
+  * Battles => implement battle system (land and water)
 
 
 # Next
