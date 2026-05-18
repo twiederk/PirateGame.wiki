@@ -3,7 +3,7 @@
 ## Business
 * [ ] Add habor
 * [x] Bug: player can leave map
-* [ ] Draw sand on water tileset image
+* [x] Draw sand on water tileset image
 * [ ] Display zoom setting
 * [ ] Add key to set zoom back to 100%
 * [ ] Set zoom limits
