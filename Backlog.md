@@ -38,3 +38,4 @@
 * Add appliction icon
 * Use own terrains from other games
 * Add GUT for tests
+* Add shallow and deep water
