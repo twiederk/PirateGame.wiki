@@ -4,9 +4,9 @@
 * [ ] Add habor
 * [x] Bug: player can leave map
 * [x] Draw sand on water tileset image
-* [ ] Display zoom setting
+* [x] Display zoom setting
 * [ ] Add key to set zoom back to 100%
-* [ ] Set zoom limits
+* [x] Set zoom limits
 
 
 
