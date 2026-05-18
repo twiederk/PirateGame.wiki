@@ -3,12 +3,6 @@
 
 # Now
 * Create spritesheet for ship
-* Add habor to buy a ship
-* Bug: player can leave map
-* Improve coast. Draw water under sand (coast), but don't collide with it OR draw sand on water tileset image
-* Display zoom setting
-* Add key to set zoom back to 100%
-* Set zoom limits
 * What makes fun in the game
   * Get inspiration form Pirates from Sid Meier, Heart of Africa (c64) and Gold of the Americans
   * Explore
