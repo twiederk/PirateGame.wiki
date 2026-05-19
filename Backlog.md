@@ -1,23 +1,24 @@
 # New
-* Add rivers
-* Add page to display game controls (ESC -> quit; E -> board/disemark ship, w/a/s/d and arrow key for movement)
 
 
 # Now
-* Create spritesheet for ship
 * What makes fun in the game
   * Get inspiration form Pirates from Sid Meier, Heart of Africa (c64) and Gold of the Americans
   * Explore map => more intresting map, treasure, cities, ancient sites, lost places
   * Make money by trading between cities => implement trading
   * Battles => implement battle system (land and water)
   * Promotion => new titles
+* Bug: When coast is north the player can't disembark ship
+* Improve collision of tiles for coast
+* Improve drawing of tiles for coast
+* Create spritesheet for ship
+* The collision sprite of the ship doesn't match the sprite of the player
 
 
 # Next
-* The collision sprite of the ship doesn't match the sprite of the player
+* Add page to display game controls (ESC -> quit; E -> board/disemark ship, w/a/s/d and arrow key for movement)
 * Bug: Starting position in cliff
 * Bug: Starting position in tree
-* Bug: When coast is north the player can't disembark ship
 * Startup takes long maybe generation of noise is the reason
 * How large must the noise texture be?
 * Create separate scene for tilemap
@@ -28,11 +29,10 @@
 * Add screenshot to `README.md`
 * Create claude structure and files
 * Fix magic numbers in `proc_gen_world.gd`
-* Improve collision of tiles for coast
-* Improve drawing of tiles for coast
 
 
 # Later
+* Add rivers
 * Add appliction icon
 * Use own terrains from other games
 * Add GUT for tests
