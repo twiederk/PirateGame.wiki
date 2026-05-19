@@ -1,5 +1,6 @@
 # New
 * Add rivers
+* Add page to display game controls (ESC -> quit; E -> board/disemark ship, w/a/s/d and arrow key for movement)
 
 
 # Now
