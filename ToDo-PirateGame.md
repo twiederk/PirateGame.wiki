@@ -10,6 +10,8 @@
 
 
 # To-Dos
+* Bug: You can make money by buying and selling the same good in the same town.
+
 ## Core Setup
 - Hardcoded seed
 - Smaller map
