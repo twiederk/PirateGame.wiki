@@ -11,6 +11,15 @@
 
 # To-Dos
 * Bug: You can make money by buying and selling the same good in the same town.
+  * Ask AI
+  * Don't update price after each purchase. Instead when the player enters the city.
+  
+## Data Models
+- Replace json with real classes and properties
+- Move methods to proper classes
+- TradingSystem gets Autoload
+- Use int instead of string for ids.
+
 
 ## Core Setup
 - Hardcoded seed
@@ -18,37 +27,14 @@
 - Add city tiles
 - Add two cities
 
-## Data Models
-- Define Goods (base price)
-- Define MarketItem (stock, supply, demand)
-- Define Player inventory (capacity)
-
-## City & Market
-- Initialize city markets
-- Assign production/consumption per city
-- Implement price calculation
-- Clamp prices (min/max)
-
 ## UI
-- see Sid Meiers Pirates, ask AI
+- see Sid Meiers Pirates
+- ask AI
 - City screen mockup
-  - City name as title
-  - City goods + prices
-  - player goods
-  - player cargo
-  - player gold
   - Different background for different city
-  - Buy/sell controls
-  - Add function to buy good
-  - Add function to sell good
-
-## Trading Logic
-- Buy goods (update inventory, gold, stock)
-- Sell goods (update inventory, gold, stock)
-- Validate transactions (capacity, money)
+  - Display goods of player:
 
 ## Simulation
-- Market update loop (production/consumption)
 - Time progression (travel or wait)
 - Price recalculation after updates
 
