@@ -30,18 +30,11 @@
 ## UI
 - see Sid Meiers Pirates
 - ask AI
-- City screen mockup
-  - Different background for different city
-  - Display goods of player:
+- Different background for different city
+- Display goods of player:
 
 ## Simulation
 - Time progression (travel or wait)
 - Price recalculation after updates
-
-## Gameplay
 - Travel between cities
 - Trigger time passage during travel
-
-
-
-
