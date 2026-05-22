@@ -10,9 +10,6 @@
 
 
 # To-Dos
-* Bug: You can make money by buying and selling the same good in the same town.
-  * Ask AI
-  * Don't update price after each purchase. Instead when the player enters the city.
   
 ## Data Models
 - Replace json with real classes and properties
