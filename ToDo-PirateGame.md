@@ -25,10 +25,7 @@
 - Add two cities
 
 ## UI
-- see Sid Meiers Pirates
-- ask AI
 - Different background for different city
-- Display goods of player:
 
 ## Simulation
 - Time progression (travel or wait)
