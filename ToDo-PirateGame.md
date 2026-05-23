@@ -18,9 +18,10 @@
 - Use Smaller map
 - Add city tiles
 - Add two cities on map
-- Let playyer travel between cities
-
-## Simulation
-- Time progression (travel or wait)
-- Price recalculation after updates
-- Trigger time passage during travel
+- Let player travel between cities
+  - enter city
+  - leave city
+- Simulation
+  - Time progression
+  - Price recalculation after updates
+   - Trigger time passage during travel
