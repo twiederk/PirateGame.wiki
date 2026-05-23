@@ -10,25 +10,17 @@
 
 
 # To-Dos
-  
-## Data Models
 - Replace json with real classes and properties
 - Move methods to proper classes
 - TradingSystem gets Autoload
 - Use int instead of string for ids.
-
-
-## Core Setup
-- Hardcoded seed
-- Smaller map
+- Set Hardcoded seed
+- Use Smaller map
 - Add city tiles
-- Add two cities
-
-## UI
-- Create GoodRow row as own scene
+- Add two cities on map
+- Let playyer travel between cities
 
 ## Simulation
 - Time progression (travel or wait)
 - Price recalculation after updates
-- Travel between cities
 - Trigger time passage during travel
