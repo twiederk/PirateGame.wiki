@@ -25,7 +25,7 @@
 - Add two cities
 
 ## UI
-- Different background for different city
+- Create GoodRow row as own scene
 
 ## Simulation
 - Time progression (travel or wait)
