@@ -24,4 +24,4 @@
 - Simulation
   - Time progression
   - Price recalculation after updates
-   - Trigger time passage during travel
+  - Trigger time passage during travel
