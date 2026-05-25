@@ -10,9 +10,8 @@
 
 
 # To-Dos
-- Stop player from walking around when city_menu is displayed
-- Add second city
 - Add signals of cities programmatically
+- Add second city
 - Replace json with real classes and properties
 - Move methods to proper classes
 - TradingSystem gets Autoload
