@@ -10,7 +10,6 @@
 
 
 # To-Dos
-- Add second city
 - Replace json with real classes and properties
 - Move methods to proper classes
 - TradingSystem gets Autoload
