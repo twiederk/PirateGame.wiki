@@ -10,6 +10,7 @@
 
 
 # To-Dos
+- Reactivate Trading_System.should_update_prices using current_game_time and price_update_interval
 - Replace json with real classes and properties
   - Fix TownTile with TownResource
 - Move methods to proper classes
