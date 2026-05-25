@@ -10,13 +10,13 @@
 
 
 # To-Dos
+- Rename Proc_Gen_World to Main
+- Rename TileMap to ProcGenWorld
 - Add second city
 - Replace json with real classes and properties
 - Move methods to proper classes
 - TradingSystem gets Autoload
 - Use int instead of string for ids.
-- Rename Proc_Gen_World to Main
-- Rename TileMap to ProcGenWorld
 - Simulation
   - Time progression
   - Price recalculation after updates
