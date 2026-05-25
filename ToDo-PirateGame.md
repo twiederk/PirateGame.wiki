@@ -10,8 +10,6 @@
 
 
 # To-Dos
-- Rename Proc_Gen_World to Main
-- Rename TileMap to ProcGenWorld
 - Add second city
 - Replace json with real classes and properties
 - Move methods to proper classes
