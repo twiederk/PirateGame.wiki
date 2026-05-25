@@ -10,15 +10,17 @@
 
 
 # To-Dos
+- Rename city scene and script to city_menu
+- Stop player from walking around when city_menu is displayed
+- Add second city
+- Add signals of cities programmatically
 - Replace json with real classes and properties
 - Move methods to proper classes
 - TradingSystem gets Autoload
 - Use int instead of string for ids.
 - Add city tiles
 - Add two cities on map
-- Let player travel between cities
-  - enter city
-  - leave city
+
 - Simulation
   - Time progression
   - Price recalculation after updates
