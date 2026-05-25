@@ -1,5 +1,6 @@
 # New
-- Create GoodRow row as own scene
+- Add day and night cycle. At night the player can't see where to travel, but towns and other caravans can have lights.
+- Create GoodRow row as own scene (TownMenu)
 
 
 # Now
