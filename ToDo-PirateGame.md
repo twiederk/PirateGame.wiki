@@ -11,6 +11,7 @@
 
 # To-Dos
 - Replace json with real classes and properties
+  - Fix TownTile with TownResource
 - Move methods to proper classes
 - TradingSystem gets Autoload
 - Use int instead of string for ids.
