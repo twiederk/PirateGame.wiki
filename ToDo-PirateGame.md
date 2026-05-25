@@ -14,8 +14,6 @@
 - Move methods to proper classes
 - TradingSystem gets Autoload
 - Use int instead of string for ids.
-- Set Hardcoded seed
-- Use Smaller map
 - Add city tiles
 - Add two cities on map
 - Let player travel between cities
