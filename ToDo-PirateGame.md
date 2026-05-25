@@ -18,9 +18,8 @@
 - Move methods to proper classes
 - TradingSystem gets Autoload
 - Use int instead of string for ids.
-- Add city tiles
-- Add two cities on map
-
+- Rename Proc_Gen_World to Main
+- Rename TileMap to ProcGenWorld
 - Simulation
   - Time progression
   - Price recalculation after updates
