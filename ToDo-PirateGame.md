@@ -10,7 +10,6 @@
 
 
 # To-Dos
-- Rename city scene and script to city_menu
 - Stop player from walking around when city_menu is displayed
 - Add second city
 - Add signals of cities programmatically
