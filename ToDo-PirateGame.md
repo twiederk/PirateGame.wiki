@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [ ] Implement trading system with two cities
+* [x] Implement trading system with two cities
 
 
 
@@ -10,4 +10,3 @@
 
 
 # To-Dos
-- When Player is in town simlation (production and consuming is stopped)
