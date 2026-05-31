@@ -1,6 +1,9 @@
 # New
 - Add day and night cycle. At night the player can't see where to travel, but towns and other caravans can have lights.
 - Create GoodRow row as own scene (TownMenu)
+- Cover simulation with unit tests
+- fix unit tests of TradingSystem
+- draw function of get_price
 
 
 # Now
