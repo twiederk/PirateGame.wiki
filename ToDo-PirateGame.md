@@ -10,11 +10,4 @@
 
 
 # To-Dos
-- Refactor TownMenu to avoid internal variables like: _trading_system, _player and _town (maybe not all)
-- Replace json with real classes and properties
-  - Fix TownTile with TownResource
-- Move methods to proper classes
-- Simulation
-  - Time progression
-  - Price recalculation after updates
-  - Trigger time passage during travel
+- When Player is in town simlation (production and consuming is stopped)
