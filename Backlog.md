@@ -9,6 +9,7 @@
   - Replace json with real classes and properties
   - Move methods to proper classes (Player, Town)
 - In town menu remove dollar sign in price column. Add gold instead
+- Bug: Fix display of town name in town menu
 
 
 # Now
