@@ -18,4 +18,6 @@
 
 
 # To-Dos
-* Creat class for goods
+* Plan solution for many trading items/goods with AI
+* TradingSystem loads all good resources and puts them as TradingItems to Player and Towns.
+* Use Dictionary instead of Array for Goods and TradingItems AND use id as key in dictionary, then you can access them directly!!!
