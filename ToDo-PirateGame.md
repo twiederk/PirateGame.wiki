@@ -13,6 +13,6 @@
 * [ ] fix unit tests of TradingSystem
 * [ ] draw function of get_price
 * [ ] Replace json with real classes and properties
-* [ ] Move methods to proper classes (Player, Town)
+* [ ] Move methods to proper classes (Town)
 
 # To-Dos
