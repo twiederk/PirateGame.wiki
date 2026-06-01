@@ -15,4 +15,7 @@
 * [ ] Replace json with real classes and properties
 * [ ] Move methods to proper classes (Town)
 
+
+
 # To-Dos
+* Creat class for goods
