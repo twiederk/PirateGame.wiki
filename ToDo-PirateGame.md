@@ -1,9 +1,9 @@
 # Requirements
 
 ## Business
+* [x] In town menu remove dollar sign in price column. Add gold instead
+* [x] Bug: Fix display of town name in town menu
 * [ ] Add a second good
-* [ ] In town menu remove dollar sign in price column. Add gold instead
-* [ ] Bug: Fix display of town name in town menu
 
 
 
