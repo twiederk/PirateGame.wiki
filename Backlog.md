@@ -1,5 +1,5 @@
 # New
-
+* Add NPC player which also journey in the world and get titles. They compete with the player for titles.
 
 
 # Now
