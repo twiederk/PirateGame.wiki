@@ -19,3 +19,7 @@
 
 # To-Dos
 * Use EXACT coding to implement multi-good trading system
+* Remove internal variables form TradingSystem
+  * var _player: Player
+  * var _towns: Array[Town]
+* TradingSystem should not directly manipulate vars of player. Player should offer methods for this and hide his internal data instead.
