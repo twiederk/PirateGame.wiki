@@ -1,11 +1,9 @@
 # New
-* Add NPC player which also journey in the world and get titles. They compete with the player for titles.
-* Add fish to water, which can be collected by player
-* Display seed
-* Format gold of player: 1000 => 1.000 (see MathDungeon -> Quersumme)
+
+
+# Now
 * Display messages when buying and selling goods, like "Nicht genug Geld", "Laderaum voll"
 * Should Town.initialize_inventory() called in Town._ready()?
-* Use EXACT coding to implement multi-good trading system
 * Remove internal variables form TradingSystem
   * var _player: Player
   * var _towns: Array[Town]
@@ -15,9 +13,8 @@
 * fix unit tests of TradingSystem
 * draw function of get_price
 * Move methods to proper classes (Town)
-
-
-# Now
+* Display seed
+* Format gold of player: 1000 => 1.000 (see MathDungeon -> Quersumme)
 * Bug: When coast is north the player can't disembark ship
 * Improve collision of tiles for coast
 * Improve drawing of tiles for coast
@@ -26,6 +23,7 @@
 
 
 # Next
+* Add fish to water, which can be collected by player
 * Add day and night cycle. At night the player can't see where to travel, but towns and other caravans can have lights.
 * Replace Town_Menu with real town map
 * Add page to display game controls (ESC -> quit; E -> board/disemark ship, w/a/s/d and arrow key for movement)
@@ -44,6 +42,10 @@
 
 
 # Later
+* Add more place to explore on map (treasure, cities of different size, ancient sites, lost places)
+* Add battle system battle system (land and water)
+* Add promotion system with new titles
+* Add NPC player which also journey in the world and get titles. They compete with the player for titles.
 * Add rivers
 * Add appliction icon
 * Use own terrains from other games
