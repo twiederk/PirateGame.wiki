@@ -2,6 +2,8 @@
 * Add NPC player which also journey in the world and get titles. They compete with the player for titles.
 * Add fish to water, which can be collected by player
 * Display seed
+* Format gold of player: 1000 => 1.000 (see MathDungeon -> Quersumme)
+* 
 
 
 # Now
