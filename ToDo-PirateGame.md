@@ -19,6 +19,7 @@
 
 # To-Dos
 * Use EXACT coding to implement multi-good trading system
+  * prepare `test_player_sells_fish_in_habor` as next test for EXACT coding
 * Remove internal variables form TradingSystem
   * var _player: Player
   * var _towns: Array[Town]
