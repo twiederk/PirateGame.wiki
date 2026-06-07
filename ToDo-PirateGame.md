@@ -8,18 +8,17 @@
 
 
 ## Technical
-* [ ] Create GoodRow row as own scene (TownMenu)
+* [x] Create GoodRow row as own scene (TownMenu)
 * [ ] Cover simulation with unit tests
 * [ ] fix unit tests of TradingSystem
 * [ ] draw function of get_price
-* [ ] Replace json with real classes and properties
+* [x] Replace json with real classes and properties
 * [ ] Move methods to proper classes (Town)
 
 
 
 # To-Dos
 * Use EXACT coding to implement multi-good trading system
-  * prepare `test_player_sells_fish_in_habor` as next test for EXACT coding
 * Remove internal variables form TradingSystem
   * var _player: Player
   * var _towns: Array[Town]
