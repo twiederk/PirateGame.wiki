@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [ ] Generate five farms and five habours on map
+* [x] Generate five farms and five habours on map
 
 
 
