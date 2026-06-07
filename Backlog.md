@@ -1,4 +1,6 @@
 # New
+* Habor and farm should have different images
+
 
 
 # Now
