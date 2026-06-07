@@ -9,10 +9,10 @@
 
 ## Technical
 * [x] Create GoodRow row as own scene (TownMenu)
+* [x] Replace json with real classes and properties
 * [ ] Cover simulation with unit tests
 * [ ] fix unit tests of TradingSystem
 * [ ] draw function of get_price
-* [x] Replace json with real classes and properties
 * [ ] Move methods to proper classes (Town)
 
 
