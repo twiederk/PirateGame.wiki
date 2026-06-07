@@ -18,12 +18,6 @@
 
 
 # Now
-* What makes fun in the game
-  * Get inspiration form Pirates from Sid Meier, Heart of Africa (c64) and Gold of the Americans
-  * Explore map => more intresting map, treasure, cities, ancient sites, lost places
-  * Make money by trading between cities => implement trading
-  * Battles => implement battle system (land and water)
-  * Promotion => new titles
 * Bug: When coast is north the player can't disembark ship
 * Improve collision of tiles for coast
 * Improve drawing of tiles for coast
