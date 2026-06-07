@@ -8,7 +8,7 @@
 
 
 ## Technical
-
+* [ ] draw function of get_price
 
 
 # To-Dos
