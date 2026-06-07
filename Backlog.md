@@ -1,5 +1,7 @@
 # New
 * Add NPC player which also journey in the world and get titles. They compete with the player for titles.
+* Add fish to water, which can be collected by player
+* Display seed
 
 
 # Now
