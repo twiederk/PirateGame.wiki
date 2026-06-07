@@ -3,7 +3,7 @@
 * Add fish to water, which can be collected by player
 * Display seed
 * Format gold of player: 1000 => 1.000 (see MathDungeon -> Quersumme)
-* 
+* Display messages when buying and selling goods, like "Nicht genug Geld", "Laderaum voll"
 
 
 # Now
