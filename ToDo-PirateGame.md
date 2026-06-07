@@ -27,3 +27,5 @@
 * Rename Player.inventory and Town.inventory to stock and use StockItem, maybe TownStockItem and PlayerStockItem
 * Should Town.initialize_inventory() called in Town._ready()?
 * Simulation is crashing when called after timeout()!!!
+* TownResource must support all goods
+* Consumen and produce must use GoodResource
