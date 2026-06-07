@@ -1,5 +1,6 @@
 # New
 * Habor and farm should have different images
+* Bug: Habors appear on farm land, but should only appear on coast
 
 
 
