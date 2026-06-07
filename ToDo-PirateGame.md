@@ -7,8 +7,10 @@
 * [ ] Format gold of player: 1000 => 1.000 (see MathDungeon -> Quersumme)
 
 
+
 ## Technical
 * [ ] draw function of get_price
+* [ ] Should Town.initialize_inventory() called in Town._ready()?
 
 
 # To-Dos
