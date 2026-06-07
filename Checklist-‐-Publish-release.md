@@ -1,5 +1,5 @@
 * all code committed and pushed to VCS
-* Tests: 0
+* Tests: 9
 * create [pull request](https://github.com/twiederk/PirateGame/pulls)
   * squash and merge pull request
 * checkout and pull main branch
