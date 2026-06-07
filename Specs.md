@@ -1,5 +1,8 @@
 # Seeds
-* `-57`
+| Seed  | Description |
+| `-57` | First world to implement trading system and cities |
+
+
 
 # Physics Layer
 
