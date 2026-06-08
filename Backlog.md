@@ -1,5 +1,6 @@
 # New
-
+Bug: Player should not start in town
+Bug: More than one town can be in same location
 
 
 
