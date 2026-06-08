@@ -1,5 +1,7 @@
 # New
-
+* Allow to save and load game
+* Add more goods
+* Allow to buy a shop in Habor
 
 # Now
 * Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
