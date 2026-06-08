@@ -2,6 +2,7 @@
 | Seed  | Description |
 | -------- | ------- |
 | `-57` | First world to implement trading system and cities |
+| `1017542286` | |
 
 
 
