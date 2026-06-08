@@ -10,15 +10,8 @@
 ## Technical
 * [x] draw function of get_price
 * [x] Should Town.initialize_inventory() called in Town._ready()?
-* [ ] Cover simulation with unit tests
-* [ ] fix unit tests of TradingSystem
+* [x] Cover simulation with unit tests
+* [x] fix unit tests of TradingSystem
 
 
 # To-Dos
-* Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND
-  * use TDD here!!!
-* TradingItem
-  * Allow stock to be 0
-  * Should there be a max number for stock
-  * Avoid that price can be 0 or negative for TradingItem
-  * use TDD here!!!
