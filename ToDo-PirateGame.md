@@ -8,7 +8,7 @@
 
 
 ## Technical
-* [ ] draw function of get_price
+* [x] draw function of get_price
 * [ ] Should Town.initialize_inventory() called in Town._ready()?
 * [ ] Cover simulation with unit tests
 * [ ] fix unit tests of TradingSystem
