@@ -17,4 +17,10 @@
 # To-Dos
 * Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND
 
+```
+	var base = 15
+	for x in range(0, 1000):
+		var y = int(base * (20.0 / max(x, 1)))
+		print(str(x) + ": " + str(y))
 
+```
