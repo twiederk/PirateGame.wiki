@@ -1,4 +1,5 @@
 # New
+* Int TownMenu _update_gui and _update_all_rows contain duplicate code (see display of Gold and Laderaum)
 * Ensure that stock of TradeItem could not be negative
 * Habor and farm should have different images
 * Bug: Player should not start in town
