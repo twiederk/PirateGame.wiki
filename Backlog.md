@@ -1,4 +1,5 @@
 # New
+* Create command line to export project
 * Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
 * TradingItem => use TDD here!!!
   * Allow stock to be 0
