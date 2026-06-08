@@ -1,26 +1,21 @@
 # New
-* Create command line to export project
+
+
+# Now
 * Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
 * TradingItem => use TDD here!!!
   * Allow stock to be 0
   * Ensure that stock of TradeItem could not be negative
   * Should there be a max number for stock
   * Avoid that price can be 0 or negative for TradingItem
-* In TownMenu _update_gui and _update_all_rows contain duplicate code (see display of Gold and Laderaum)
 * Habor and farm should have different images
-* Bug: Player should not start in town
-* Bug: More than one town can be in same location
-
-
-
-# Now
 * Display messages when buying and selling goods, like "Nicht genug Geld", "Laderaum voll"
+* Move methods from TradingSystem to proper classes
 * Remove internal variables form TradingSystem
   * var _player: Player
   * var _towns: Array[Town]
 * TradingSystem should not directly manipulate vars of player. Player should offer methods for this and hide his internal data instead.
 * Rename Player.inventory and Town.inventory to stock and use StockItem, maybe TownStockItem and PlayerStockItem
-* Move methods to proper classes (Town)
 * Bug: When coast is north the player can't disembark ship
 * Improve collision of tiles for coast
 * Improve drawing of tiles for coast
@@ -29,6 +24,10 @@
 
 
 # Next
+* In TownMenu _update_gui and _update_all_rows contain duplicate code (see display of Gold and Laderaum)
+* Bug: Player should not start in town
+* Bug: More than one town can be in same location
+* Create command line to export project
 * Add fish to water, which can be collected by player
 * Add day and night cycle. At night the player can't see where to travel, but towns and other caravans can have lights.
 * Replace Town_Menu with real town map
