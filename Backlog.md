@@ -2,6 +2,10 @@
 * Allow to save and load game
 * Add more goods
 * Allow to buy a shop in Habor
+* Smaller ships are slower and have lower duration
+* Generate background images for towns with AI
+* Try to replace the wanderer sprite map with sprite map of boat
+* Support smaller and larger towns. Later towns have more goods to trade and their sprite has more houses
 
 # Now
 * Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
