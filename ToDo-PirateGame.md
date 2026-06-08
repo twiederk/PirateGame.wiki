@@ -15,6 +15,6 @@
 
 
 # To-Dos
-
+* Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND
 
 
