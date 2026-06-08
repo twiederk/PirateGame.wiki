@@ -16,10 +16,14 @@
 
 # To-Dos
 * Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND
-* Allow stock to be 0
-* Should there be a max number for stock
-* Avoid that price can be 0 or negative for TradingItem
+  * use TDD here!!!
+* TradingItem
+  * Allow stock to be 0
+  * Should there be a max number for stock
+  * Avoid that price can be 0 or negative for TradingItem
+  * use TDD here!!!
 * How does the funktion behave with different base values?
+  * Draw function in excel
 ```
 	var base = 15
 	for x in range(0, 1000):
