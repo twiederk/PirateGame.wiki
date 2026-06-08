@@ -1,6 +1,11 @@
 # New
-* Int TownMenu _update_gui and _update_all_rows contain duplicate code (see display of Gold and Laderaum)
-* Ensure that stock of TradeItem could not be negative
+* Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
+* TradingItem => use TDD here!!!
+  * Allow stock to be 0
+  * Ensure that stock of TradeItem could not be negative
+  * Should there be a max number for stock
+  * Avoid that price can be 0 or negative for TradingItem
+* In TownMenu _update_gui and _update_all_rows contain duplicate code (see display of Gold and Laderaum)
 * Habor and farm should have different images
 * Bug: Player should not start in town
 * Bug: More than one town can be in same location
