@@ -12,7 +12,7 @@
 - [x] Remove internal variables form TradingSystem
   - [x] var _player: Player
   - [x] var _towns: Array[Town]
-- [ ] Add Player.get_trade_item(good_id) to avoid direct access to inventory of player. Rename Player.inventory to Player._inventory
+- [x] Add Player.get_trade_item(good_id) to avoid direct access to inventory of player. Rename Player.inventory to Player._inventory
 - [ ] In TownMenu _update_gui and _update_all_rows contain duplicate code (see display of Gold and Laderaum)
 
 
