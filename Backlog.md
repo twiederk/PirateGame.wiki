@@ -7,6 +7,7 @@
 * Create spritesheet for ship
 * Support smaller and larger towns. Later towns have more goods to trade and their sprite has more houses
 * Add forest as land area
+* Player moves slower through forest
 * Allow to save and load game
 * Add more goods
 * Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
