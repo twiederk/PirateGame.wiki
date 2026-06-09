@@ -6,11 +6,9 @@
 
 
 ## Technical
-- [ ] TradingItem => use TDD here!!!
-  - [ ] Allow stock to be 0
-  - [ ] Ensure that stock of TradeItem could not be negative
-  - [ ] Should there be a max number for stock
-  - [ ] Avoid that price can be 0 or negative for TradingItem
+- [x] TradingItem
+  - [x] Allow stock to be 0
+  - [x] Ensure that stock of TradeItem could not be negative
 - [ ] Move methods from TradingSystem to proper classes
 - [ ] Remove internal variables form TradingSystem
   - [ ] var _player: Player
