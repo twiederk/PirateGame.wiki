@@ -9,8 +9,8 @@
 - [x] TradingItem
   - [x] Allow stock to be 0
   - [x] Ensure that stock of TradeItem could not be negative
-- [ ] Remove internal variables form TradingSystem
-  - [ ] var _player: Player
+- [x] Remove internal variables form TradingSystem
+  - [x] var _player: Player
   - [x] var _towns: Array[Town]
 - [ ] Move methods from TradingSystem to proper classes
 - [ ] TradingSystem should not directly manipulate vars of player. Player should offer methods for this and hide his internal data instead.
