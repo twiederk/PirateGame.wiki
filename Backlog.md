@@ -1,7 +1,9 @@
 # New
+* Display player inventory (gold, goods, ship)
+* Add new towns (Woodcamp in forest, Mine in mountains)
+* Add forest as land area
 * Allow to save and load game
 * Add more goods
-* Allow to buy a ship in Habor
 * Smaller ships are slower and decade faster
 * Generate background images for towns with AI
 * Try to replace the wanderer sprite map with sprite map of boat
