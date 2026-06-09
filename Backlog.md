@@ -1,11 +1,10 @@
 # New
-* Should there be a max number for stock of towns?
-* Create separate TradingItemTable scene used by TownMenu
-* Ships can only be bought in habor
 
 
 
 # Now
+* Create separate TradingItemTable scene used by TownMenu
+* Ships can only be bought in habor
 * Try to replace the wanderer sprite map with sprite map of boat
 * Create spritesheet for ship
 * Support smaller and larger towns. Later towns have more goods to trade and their sprite has more houses
@@ -20,6 +19,7 @@
 
 
 # Next
+* Should there be a max number for stock of towns?
 * The collision sprite of the ship doesn't match the sprite of the player
 * Bug: When coast is north the player can't disembark ship
 * Improve collision of tiles for coast
