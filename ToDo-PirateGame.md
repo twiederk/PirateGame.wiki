@@ -19,3 +19,12 @@
 
 
 # To-Dos
+* Add Player.has_ship: bool = false
+* Check in _input if has_ship is true, only then the input of 'e' is executed
+* Add button to buy ship to TownMenu
+  * Disable button when player already has_ship
+* The price for the ship is written on the button like: Schiff kaufen (500 gold)
+* _on_buy_ship_button_pressed
+  * check if player has enough gold
+  * remove gold from player
+  * Player.has_ship = true
