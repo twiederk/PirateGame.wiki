@@ -1,4 +1,5 @@
 # New
+* Should there be a max number for stock of towns?
 
 
 # Now
