@@ -1,5 +1,7 @@
 # New
 * Should there be a max number for stock of towns?
+* Create separate TradingItemTable scene used by TownMenu
+
 
 
 # Now
