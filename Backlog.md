@@ -1,10 +1,4 @@
 # New
-* Ships can only be bought in habor
-* Try to replace the wanderer sprite map with sprite map of boat
-* Create spritesheet for ship
-* The collision sprite of the ship doesn't match the sprite of the player
-* Display messages when buying and selling goods, like "Nicht genug Geld", "Laderaum voll"
-* Create separate TradingItemTable scene used by TownMenu
 
 
 
