@@ -1,5 +1,6 @@
 # New
 * Replace animation_player and animation_tree by animated_sprite and sprite_frames. This is much simpler.
+* Create class/resource for ship
 * Add Town.stock_limit
 * TradingSystem.get_price needs to retrun at least 1
 * Add Player.global_position and Player.tile_map_position to debug screen
