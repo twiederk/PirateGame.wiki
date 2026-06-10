@@ -2,14 +2,16 @@
 
 
 # Now
+* Allow to save and load game
 * Create separate TradingItemTable scene used by TownMenu
 * In Player replace animation_player and animation_tree by animated_sprite and sprite_frames. This is much simpler.
 * Ships can only be bought in habor
 * Create class/resource for ship
+* Smaller ships are slower
+* Smaller ships decade faster
 * Add forest as land area
 * Player moves slower through forest
 * Fix magic numbers in `proc_gen_world.gd`
-* Allow to save and load game
 * Add screenshot to `README.md`
 
 
@@ -28,7 +30,6 @@
 * Improve collision of tiles for coast
 * Improve drawing of tiles for coast
 * Add new towns (Woodcamp in forest, Mine in mountains)
-* Smaller ships are slower and decade faster
 * Display player inventory (gold, goods, ship)
 * Bug: More than one town can be in same location
 * Bug: Starting position in town
