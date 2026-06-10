@@ -4,8 +4,6 @@
 
 # Now
 * Allow to save and load game
-* Create separate TradingItemTable scene used by TownMenu
-* In Player replace animation_player and animation_tree by animated_sprite and sprite_frames. This is much simpler.
 * Ships can only be bought in habor
 * Create class/resource for ship
 * Smaller ships are slower
@@ -13,6 +11,7 @@
 * Add forest as land area
 * Player moves slower through forest
 * Fix magic numbers in `proc_gen_world.gd`
+* Create separate TradingItemTable scene used by TownMenu
 * Add screenshot to `README.md`
 
 
