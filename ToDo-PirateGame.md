@@ -6,8 +6,8 @@
 
 
 ## Technical
-* [ ] Try to replace the wanderer sprite map with sprite map of boat
-* [ ] Create spritesheet for ship
+* [x] Try to replace the wanderer sprite map with sprite map of boat
+* [x] Create spritesheet for ship
 * [ ] The collision sprite of the ship doesn't match the sprite of the player
 * [ ] Create separate TradingItemTable scene used by TownMenu
 
