@@ -1,25 +1,24 @@
 # New
-* The collision sprite of the ship doesn't match the sprite of the player
-* Create separate TradingItemTable scene used by TownMenu
-* Ships can only be bought in habor
-* In Player replace animation_player and animation_tree by animated_sprite and sprite_frames. This is much simpler.
-* Create class/resource for ship
-* Add Town.stock_limit
-* TradingSystem.get_price needs to retrun at least 1
-* Add Player.global_position and Player.tile_map_position to debug screen
 
 
 # Now
+* Create separate TradingItemTable scene used by TownMenu
+* In Player replace animation_player and animation_tree by animated_sprite and sprite_frames. This is much simpler.
+* Ships can only be bought in habor
+* Create class/resource for ship
 * Add forest as land area
-* Fix magic numbers in `proc_gen_world.gd`
 * Player moves slower through forest
+* Fix magic numbers in `proc_gen_world.gd`
 * Allow to save and load game
-* Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
 * Add screenshot to `README.md`
 
 
 
 # Next
+* Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
+* Add Town.stock_limit
+* The collision sprite of the ship doesn't match the sprite of the player
+* Add Player.global_position and Player.tile_map_position to debug screen
 * Add more goods
 * Support smaller and larger towns. Later towns have more goods to trade and their sprite has more houses
 * Generate background images for towns with AI
