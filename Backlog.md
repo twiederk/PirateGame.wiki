@@ -1,6 +1,7 @@
 # New
 
 
+
 # Now
 * Allow to save and load game
 * Create separate TradingItemTable scene used by TownMenu
@@ -17,6 +18,7 @@
 
 
 # Next
+* Add fog of war
 * Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
 * Add Town.stock_limit
 * The collision sprite of the ship doesn't match the sprite of the player
