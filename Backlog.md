@@ -1,5 +1,7 @@
 # New
-
+* Add Town.stock_limit
+* TradingSystem.get_price needs to retrun at least 1
+* Add Player.global_position and Player.tile_map_position to debug screen
 
 
 # Now
