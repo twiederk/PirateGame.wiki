@@ -1,5 +1,8 @@
 # New
-* Replace animation_player and animation_tree by animated_sprite and sprite_frames. This is much simpler.
+* The collision sprite of the ship doesn't match the sprite of the player
+* Create separate TradingItemTable scene used by TownMenu
+* Ships can only be bought in habor
+* In Player replace animation_player and animation_tree by animated_sprite and sprite_frames. This is much simpler.
 * Create class/resource for ship
 * Add Town.stock_limit
 * TradingSystem.get_price needs to retrun at least 1
