@@ -2,11 +2,12 @@
 
 ## Business
 * [ ] Display messages when buying and selling goods, like "Nicht genug Geld", "Laderaum voll"
+* [x] The facing direction of the ship is visible
+* [x] The player can buy two differnt ships in town
 
 
 ## Technical
-* [x] Try to replace the wanderer sprite map with sprite map of boat
-* [x] Create spritesheet for ship
+
 
 
 # To-Dos
