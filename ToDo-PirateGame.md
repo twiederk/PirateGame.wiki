@@ -13,4 +13,3 @@
 
 
 # To-Dos
-* Remove more magic numbers from `proc_gen_world.gd`
