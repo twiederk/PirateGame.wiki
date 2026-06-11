@@ -6,11 +6,11 @@
 
 
 ## Technical
+* [x] Add screenshot to `README.md`
 * [ ] Fix magic numbers in `proc_gen_world.gd`
 * [ ] Create separate TradingItemTable scene used by TownMenu
-* [x] Add screenshot to `README.md`
 
 
 
 # To-Dos
-
+* Remove more magic numbers from `proc_gen_world.gd`
