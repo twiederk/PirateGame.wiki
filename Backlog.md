@@ -2,6 +2,8 @@
 * Search for websites which offer AI to create content for games like images, sprite sheets, etc.
 * Display sound when displaying  message in TownMenu
 * Publish game on Stream
+* Use only one tileset for all terrains (see [
+Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.youtube.com/watch?v=qqBhzkUiIKM))
 
 
 # Now
