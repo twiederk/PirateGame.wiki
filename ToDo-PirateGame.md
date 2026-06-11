@@ -8,7 +8,7 @@
 ## Technical
 * [ ] Fix magic numbers in `proc_gen_world.gd`
 * [ ] Create separate TradingItemTable scene used by TownMenu
-* [ ] Add screenshot to `README.md`
+* [x] Add screenshot to `README.md`
 
 
 
