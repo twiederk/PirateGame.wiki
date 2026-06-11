@@ -7,7 +7,7 @@
 
 ## Technical
 * [x] Add screenshot to `README.md`
-* [ ] Fix magic numbers in `proc_gen_world.gd`
+* [x] Fix magic numbers in `proc_gen_world.gd`
 * [ ] Create separate TradingItemTable scene used by TownMenu
 
 
