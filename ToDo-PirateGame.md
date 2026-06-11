@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [ ] Allow to save and load game
+* [ ] Allow to save and load game (player.global_position, player.gold)
 
 
 
