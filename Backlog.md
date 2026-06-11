@@ -3,16 +3,12 @@
 
 
 # Now
-* Allow to save and load game
 * Ships can only be bought in habor
 * Create class/resource for ship
 * Smaller ships are slower
 * Smaller ships decade faster
 * Add forest as land area
 * Player moves slower through forest
-* Fix magic numbers in `proc_gen_world.gd`
-* Create separate TradingItemTable scene used by TownMenu
-* Add screenshot to `README.md`
 
 
 
