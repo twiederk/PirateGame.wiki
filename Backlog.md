@@ -1,4 +1,5 @@
 # New
+* Delete `feature_save_load.md`
 * Convert SaveManager.load_game_state: Dictionary in GameState class with proper getter and setter and converting functions
 * Cover Trading.simulation with unit tests
 * The player can add buildings to a town (Kontor, Kirche, Kathedrale, Dom, Rathaus, ...).
