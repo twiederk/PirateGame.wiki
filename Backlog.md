@@ -1,8 +1,12 @@
 # New
 
 
+
 # Now
+* `TradingSystem.SIMULATION_STEP` should bei 60 secs
+* Ship should cost 5.000 gold
 * Ships can only be bought in habor
+* Add shallow and deep water
 * Add forest as land area
 * Player moves slower through forest
 
@@ -64,4 +68,4 @@ Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.yout
 * Add appliction icon
 * Use own terrains from other games
 * Add GUT for tests
-* Add shallow and deep water
+
