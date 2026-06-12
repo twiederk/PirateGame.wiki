@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [ ] Allow to save and load game (player.global_position, player.gold)
+* [x] Allow to save and load game
 
 
 
@@ -13,11 +13,3 @@
 
 
 # To-Dos
-* [x] Phase 1: Start GUI Scene (UI Foundation)
-* [ ] Phase 2: Save/Load System Implementation
-  * World
-    * [x] seed_value
-  * Player
-    * [ ] position
-    * [ ] gold
-* [ ] Phase 3: Pause/Save Menu
