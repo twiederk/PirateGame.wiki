@@ -2,20 +2,14 @@
 
 
 # Now
-* Save/load inventory of player
-* Save/load inventory of city
-* Delete `feature_save_load.md`
-* Convert SaveManager.load_game_state: Dictionary in GameState class with proper getter and setter and converting functions
 * Ships can only be bought in habor
-* Create class/resource for ship
-* Smaller ships are slower
-* Smaller ships decade faster
 * Add forest as land area
 * Player moves slower through forest
 
 
 
 # Next
+* Smaller ships decade faster
 * Create ShopMenu as part of Town to allow to by ships
 * Allow to buy wagons to increase capacity of player
 * Search for websites which offer AI to create content for games like images, sprite sheets, etc.
