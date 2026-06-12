@@ -1,20 +1,11 @@
 # New
-* Delete `feature_save_load.md`
-* Convert SaveManager.load_game_state: Dictionary in GameState class with proper getter and setter and converting functions
-* Cover Trading.simulation with unit tests
-* The player can add buildings to a town (Kontor, Kirche, Kathedrale, Dom, Rathaus, ...).
-  * Adding buildings increases the rank of the player.
-  * The player can increase the size of the city by adding buildings
-* The Kontor allows the player to store goods
-* Player starts in a town. Does the player need a hometown.
-* Search for websites which offer AI to create content for games like images, sprite sheets, etc.
-* Display sound when displaying  message in TownMenu
-* Publish game on Stream
-* Use only one tileset for all terrains (see [
-Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.youtube.com/watch?v=qqBhzkUiIKM))
 
 
 # Now
+* Save/load inventory of player
+* Save/load inventory of city
+* Delete `feature_save_load.md`
+* Convert SaveManager.load_game_state: Dictionary in GameState class with proper getter and setter and converting functions
 * Ships can only be bought in habor
 * Create class/resource for ship
 * Smaller ships are slower
@@ -25,7 +16,18 @@ Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.yout
 
 
 # Next
-* Add fog of war
+* Create ShopMenu as part of Town to allow to by ships and wagons
+* Search for websites which offer AI to create content for games like images, sprite sheets, etc.
+* Display sound when displaying  message in TownMenu
+* Publish game on Stream
+* Use only one tileset for all terrains (see [
+Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.youtube.com/watch?v=qqBhzkUiIKM))
+* The player can add buildings to a town (Kontor, Kirche, Kathedrale, Dom, Rathaus, ...).
+  * Adding buildings increases the rank of the player.
+  * The player can increase the size of the city by adding buildings
+* The Kontor allows the player to store goods
+* Player starts in a town. Does the player need a home town?
+* Cover Trading.simulation with unit tests
 * Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
 * Add Town.stock_limit
 * The collision sprite of the ship doesn't match the sprite of the player
@@ -57,6 +59,7 @@ Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.yout
 
 
 # Later
+* Add fog of war
 * Replace Town_Menu with real town map
 * Add more place to explore on map (treasure, cities of different size, ancient sites, lost places)
 * Add battle system battle system (land and water)
