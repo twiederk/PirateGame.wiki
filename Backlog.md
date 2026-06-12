@@ -16,7 +16,8 @@
 
 
 # Next
-* Create ShopMenu as part of Town to allow to by ships and wagons
+* Create ShopMenu as part of Town to allow to by ships
+* Allow to buy wagons to increase capacity of player
 * Search for websites which offer AI to create content for games like images, sprite sheets, etc.
 * Display sound when displaying  message in TownMenu
 * Publish game on Stream
