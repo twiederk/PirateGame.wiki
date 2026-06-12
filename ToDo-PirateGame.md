@@ -1,14 +1,10 @@
 # Requirements
 
 ## Business
-* [x] Allow to save and load game
 
 
 
 ## Technical
-* [x] Add screenshot to `README.md`
-* [x] Fix magic numbers in `proc_gen_world.gd`
-* [x] Create separate `TradingItemTable` node to avoid conflict with `TravelButton`
 
 
 
