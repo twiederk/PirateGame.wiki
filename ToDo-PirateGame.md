@@ -15,11 +15,9 @@
 # To-Dos
 * [x] Phase 1: Start GUI Scene (UI Foundation)
 * [ ] Phase 2: Save/Load System Implementation
+  * World
+    * [ ] seed_value
   * Player
-    * position
-    * gold
-    * capacity
-    * inventory
-  * Towns (by node name)
-    * inventory
-* [ ] Phase 3: Pause Menu & Load Menu
+    * [ ] position
+    * [ ] gold
+* [ ] Phase 3: Pause/Save Menu
