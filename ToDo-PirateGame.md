@@ -16,7 +16,7 @@
 * [x] Phase 1: Start GUI Scene (UI Foundation)
 * [ ] Phase 2: Save/Load System Implementation
   * World
-    * [ ] seed_value
+    * [x] seed_value
   * Player
     * [ ] position
     * [ ] gold
