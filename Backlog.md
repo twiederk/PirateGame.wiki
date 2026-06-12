@@ -1,4 +1,5 @@
 # New
+* Cover Trading.simulation with unit tests
 * The player can add buildings to a town (Kontor, Kirche, Kathedrale, Dom, Rathaus, ...).
   * Adding buildings increases the rank of the player.
   * The player can increase the size of the city by adding buildings
