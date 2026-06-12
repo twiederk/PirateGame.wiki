@@ -1,4 +1,9 @@
 # New
+* The player can add buildings to a town (Kontor, Kirche, Kathedrale, Dom, Rathaus, ...).
+  * Adding buildings increases the rank of the player.
+  * The player can increase the size of the city by adding buildings
+* The Kontor allows the player to store goods
+* Player starts in a town. Does the player need a hometown.
 * Search for websites which offer AI to create content for games like images, sprite sheets, etc.
 * Display sound when displaying  message in TownMenu
 * Publish game on Stream
