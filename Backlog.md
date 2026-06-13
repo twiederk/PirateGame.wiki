@@ -1,16 +1,21 @@
 # New
-* Improve image of ship
+
 
 
 # Now
+* Save load ship of player
 * Ships can only be bought in habor
+* Convert `SaveManager.load_game_state: Dictionary` in `GameState` class with proper getter and setter and converting functions
 * Add shallow and deep water
-* Add forest as land area
-* Player moves slower through forest
+* Save/load inventory of player
+* Save/load inventory of towns
 
 
 
 # Next
+* Add forest as land area
+* Player moves slower through forest
+* Improve image of ship
 * Smaller ships decade faster
 * Create ShopMenu as part of Town to allow to by ships
 * Allow to buy wagons to increase capacity of player
