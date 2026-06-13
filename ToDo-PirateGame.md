@@ -3,9 +3,9 @@
 ## Business
 * [x] `TradingSystem.SIMULATION_STEP` should bei 60 secs
 * [x] Ship should cost 5.000 gold
+* [x] Smaller ships move slower
 * [ ] Save/load inventory of player
 * [ ] Save/load inventory of towns
-* [x] Smaller ships move slower
 
 
 
