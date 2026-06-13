@@ -3,3 +3,4 @@
 * [Nick Montfort](https://nickm.com)
 * [Tracery](https://github.com/galaxykate/tracery) grammer
 * [Podcast GDC Special - Derek Yu and Slay the Spire](https://eggplant.show/15-gdc-special-derek-yu-and-slay-the-spire)
+* [Making Noise](https://blog.form.dev/pixelart/perlin-noise)
