@@ -16,5 +16,6 @@
   * [End-to-End Procedural Generation in Caves of Qud](https://www.youtube.com/watch?v=jV-DZqdKlnE)
   * [Procedurally Generating History in Caves of Qud](http://youtube.com/watch?v=H0sLa1y3BW4)
   * [IRDC US 2015 - Brian Bucklew, Data-Driven Engines of Qud and Sproggiwood](https://www.youtube.com/watch?v=U03XXzcThGU)
+  * [Slay the Spire: Metrics Driven Design and Balance](https://www.youtube.com/watch?v=7rqfbvnO_H0)
 * [Maxim Gumin](https://github.com/mxgmn)
   * [MarkovJunior](https://github.com/mxgmn/MarkovJunior)
