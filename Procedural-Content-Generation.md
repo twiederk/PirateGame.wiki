@@ -19,3 +19,7 @@
   * [Slay the Spire: Metrics Driven Design and Balance](https://www.youtube.com/watch?v=7rqfbvnO_H0)
 * [Maxim Gumin](https://github.com/mxgmn)
   * [MarkovJunior](https://github.com/mxgmn/MarkovJunior)
+* Events
+  * [PCG Workshop](https://pcgworkshop.com/)
+  * [AIIDE Workshop on Experimental AI in Games](https://www.exag.org/)
+  * [Roguelike Celebration](https://www.roguelike.club/)
