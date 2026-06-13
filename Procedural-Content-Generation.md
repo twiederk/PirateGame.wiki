@@ -1,7 +1,8 @@
 * [JS13K game jam](https://js13kgames.com)
 * [Interview with David Braben](https://theguardian.com/books/2003/oct/18/features.weekend)
 * [Nick Montfort](https://nickm.com)
-* [Tracery](https://github.com/galaxykate/tracery) grammer
+* [Kate Compton](https://github.com/galaxykate)
+  * [Tracery](https://github.com/galaxykate/tracery)
 * [Podcast GDC Special - Derek Yu and Slay the Spire](https://eggplant.show/15-gdc-special-derek-yu-and-slay-the-spire)
 * [Making Noise](https://blog.form.dev/pixelart/perlin-noise)
 * Oleg Dolya
@@ -15,3 +16,5 @@
   * [End-to-End Procedural Generation in Caves of Qud](https://www.youtube.com/watch?v=jV-DZqdKlnE)
   * [Procedurally Generating History in Caves of Qud](http://youtube.com/watch?v=H0sLa1y3BW4)
   * [IRDC US 2015 - Brian Bucklew, Data-Driven Engines of Qud and Sproggiwood](https://www.youtube.com/watch?v=U03XXzcThGU)
+* [Maxim Gumin](https://github.com/mxgmn)
+  * [MarkovJunior](https://github.com/mxgmn/MarkovJunior)
