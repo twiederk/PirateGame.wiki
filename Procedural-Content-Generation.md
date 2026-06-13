@@ -14,3 +14,4 @@
 * Talks on YouTube
   * [End-to-End Procedural Generation in Caves of Qud](https://www.youtube.com/watch?v=jV-DZqdKlnE)
   * [Procedurally Generating History in Caves of Qud](http://youtube.com/watch?v=H0sLa1y3BW4)
+  * [IRDC US 2015 - Brian Bucklew, Data-Driven Engines of Qud and Sproggiwood](https://www.youtube.com/watch?v=U03XXzcThGU)
