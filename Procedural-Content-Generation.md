@@ -7,3 +7,6 @@
 * Oleg Dolya
   * [Beautiful map generators](https://watabou.itch.io/)
   * [Stunning map-maker](https://redblobgames.com/)
+* Drunkard’s Walk
+  * [Drunkard’s Walk - German](https://de.wikipedia.org/wiki/Drunkard%E2%80%99s_Walk)
+  * [Random walk](https://en.wikipedia.org/wiki/Random_walk)
