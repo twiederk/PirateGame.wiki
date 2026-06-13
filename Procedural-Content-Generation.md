@@ -23,3 +23,4 @@
   * [PCG Workshop](https://pcgworkshop.com/)
   * [AIIDE Workshop on Experimental AI in Games](https://www.exag.org/)
   * [Roguelike Celebration](https://www.roguelike.club/)
+* [Mark R. Johnson](https://www.markrjohnsongames.com/)
