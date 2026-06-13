@@ -1,2 +1,2 @@
-[JS13K game jam](https://js13kgames.com)
-[Interview with David Braben](https://theguardian.com/books/2003/oct/18/features.weekend)
+* [JS13K game jam](https://js13kgames.com)
+* [Interview with David Braben](https://theguardian.com/books/2003/oct/18/features.weekend)
