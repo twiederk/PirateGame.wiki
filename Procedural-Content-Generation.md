@@ -6,4 +6,4 @@
 * [Making Noise](https://blog.form.dev/pixelart/perlin-noise)
 * Oleg Dolya
   * [Beautiful map generators](https://watabou.itch.io/)
-  * [Stunnign map-maker](https://redblobgames.com/)
+  * [Stunning map-maker](https://redblobgames.com/)
