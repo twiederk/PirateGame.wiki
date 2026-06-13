@@ -11,4 +11,6 @@
   * [Drunkard’s Walk - German](https://de.wikipedia.org/wiki/Drunkard%E2%80%99s_Walk)
   * [Random walk](https://en.wikipedia.org/wiki/Random_walk)
 * [Shadertoy](https://www.shadertoy.com/)
-* [End-to-End Procedural Generation in Caves of Qud](https://www.youtube.com/watch?v=jV-DZqdKlnE)
+* Talks on YouTube
+  * [End-to-End Procedural Generation in Caves of Qud](https://www.youtube.com/watch?v=jV-DZqdKlnE)
+  * [Procedurally Generating History in Caves of Qud](http://youtube.com/watch?v=H0sLa1y3BW4)
