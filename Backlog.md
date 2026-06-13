@@ -1,5 +1,5 @@
 # New
-
+* Hide Ship table when town offers no ships
 
 
 # Now
