@@ -2,3 +2,4 @@
 * [Interview with David Braben](https://theguardian.com/books/2003/oct/18/features.weekend)
 * [Nick Montfort](https://nickm.com)
 * [Tracery](https://github.com/galaxykate/tracery) grammer
+* [Podcast GDC Special - Derek Yu and Slay the Spire](https://eggplant.show/15-gdc-special-derek-yu-and-slay-the-spire)
