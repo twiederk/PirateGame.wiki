@@ -1,4 +1,10 @@
 # New
+* Bug: `ship_sailing.tres`: Segelship => Segelschiff
+* Player moves to fast on land (reduce `LAND_SPEED`)
+* Display town names on map
+* Display town names only when player has visited the town
+* Add border of water around world
+* Display message when game is saved
 
 
 # Now
