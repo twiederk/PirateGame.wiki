@@ -1,62 +1,63 @@
 # New
-* Hide Ship table when town offers no ships
 
 
 # Now
 * Save/load inventory of player
 * Save/load inventory of towns
+* Add forest as land area
+* Improve image of sailing ship
+* Add Player.global_position and Player.tile_map_position to debug screen
+* Add more goods
+* Support smaller and larger towns. Later towns have more goods to trade and their sprite has more houses
+* Generate background images for towns with AI
+* Habor and farm should have different images
+* Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
+* Bug: When coast is north the player can't disembark ship
+* Display player inventory (gold, goods, ship)
+* Hide Ship table when town offers no ships
+* Create command line to export project
+* Display player inventory (gold, goods, ship)
+* Add Woodcamp in forest as new town
 
 
 
 # Next
-* Add forest as land area
 * Player moves slower through forest
-* Improve image of ship
 * Smaller ships decade faster
 * Create ShopMenu as part of Town to allow to by ships
 * Allow to buy wagons to increase capacity of player
 * Search for websites which offer AI to create content for games like images, sprite sheets, etc.
 * Display sound when displaying  message in TownMenu
 * Publish game on Stream
-* Use only one tileset for all terrains (see [
-Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.youtube.com/watch?v=qqBhzkUiIKM))
 * The player can add buildings to a town (Kontor, Kirche, Kathedrale, Dom, Rathaus, ...).
   * Adding buildings increases the rank of the player.
   * The player can increase the size of the city by adding buildings
 * The Kontor allows the player to store goods
 * Player starts in a town. Does the player need a home town?
 * Cover Trading.simulation with unit tests
-* Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
 * Add Town.stock_limit
 * The collision sprite of the ship doesn't match the sprite of the player
-* Add Player.global_position and Player.tile_map_position to debug screen
-* Add more goods
-* Support smaller and larger towns. Later towns have more goods to trade and their sprite has more houses
-* Generate background images for towns with AI
-* Habor and farm should have different images
 * Should there be a max number for stock of towns?
-* Bug: When coast is north the player can't disembark ship
 * Improve collision of tiles for coast
 * Improve drawing of tiles for coast
-* Add new towns (Woodcamp in forest, Mine in mountains)
-* Display player inventory (gold, goods, ship)
+* Add new Mine in mountains as new town
 * Bug: More than one town can be in same location
 * Bug: Starting position in town
 * Bug: Starting position in cliff
 * Bug: Starting position in tree
 * Bug: Player can leave screen if land reaches to lower (south) border, maybe same is possible for right (east)
-* Create command line to export project
 * Add fish to water, which can be collected by player
 * Add day and night cycle. At night the player can't see where to travel, but towns and other caravans can have lights.
 * Add page to display game controls (ESC -> quit; E -> board/disemark ship, w/a/s/d and arrow key for movement)
 * How large must the noise texture be?
-* Add start menu
 * Add overview map
 * Add treasure
 * Create claude structure and files
-
+* Add Godot CLI to allow AI to execute test
 
 # Later
+* Use only one tileset for all terrains (see [
+Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.youtube.com/watch?v=qqBhzkUiIKM))
 * Add fog of war
 * Replace Town_Menu with real town map
 * Add more place to explore on map (treasure, cities of different size, ancient sites, lost places)
