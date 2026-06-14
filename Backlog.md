@@ -5,10 +5,11 @@
 * Save/load inventory of player
 * Save/load inventory of towns
 * Add forest as land area
+* Add Woodcamp in forest as new town
+* Add more goods (wood)
+* Support smaller and larger towns. Later towns have more goods to trade and their sprite has more houses
 * Improve image of sailing ship
 * Add Player.global_position and Player.tile_map_position to debug screen
-* Add more goods
-* Support smaller and larger towns. Later towns have more goods to trade and their sprite has more houses
 * Generate background images for towns with AI
 * Habor and farm should have different images
 * Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
@@ -16,8 +17,6 @@
 * Display player inventory (gold, goods, ship)
 * Hide Ship table when town offers no ships
 * Create command line to export project
-* Display player inventory (gold, goods, ship)
-* Add Woodcamp in forest as new town
 
 
 
