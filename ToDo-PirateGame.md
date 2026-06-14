@@ -3,7 +3,7 @@
 ## Business
 * [x] Save load ship of player
 * [x] Ships can only be bought in habor
-* [ ] Add shallow and deep water
+* [x] Add shallow and deep water
 
 
 
