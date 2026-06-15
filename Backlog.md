@@ -1,15 +1,9 @@
 # New
-* Bug: `ship_sailing.tres`: Segelship => Segelschiff
-* Player moves to fast on land (reduce `LAND_SPEED`)
-* Display town names on map
-* Display town names only when player has visited the town
-* Add border of water around world
-* Display message when game is saved
 
 
 # Now
-* Save/load inventory of player
-* Save/load inventory of towns
+* Display town names on map
+* Display town names only when player has visited the town
 * Add forest as land area
 * Add Woodcamp in forest as new town
 * Add more goods (wood)
@@ -27,6 +21,7 @@
 
 
 # Next
+* Add border of water around world
 * Player moves slower through forest
 * Smaller ships decade faster
 * Create ShopMenu as part of Town to allow to by ships
