@@ -14,6 +14,3 @@
 
 
 # To-Dos
-* Use TDD to implement save/load
-* Player can use player_data = save_data["player"] to make it simpler
-* World can use world_data = save_data["world"] to make it simpler
