@@ -1,5 +1,5 @@
 # New
-
+* Create Serialation class for Player, ProcGenWorld and TradingSystem to reduce code and resposibility for these classes
 
 # Now
 * Display town names on map
