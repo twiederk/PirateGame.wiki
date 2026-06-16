@@ -1,12 +1,9 @@
 # New
-* Create Serialization class for Player, ProcGenWorld and TradingSystem to reduce code and resposibility for these classes
+
 
 # Now
 * Display town names on map
 * Display town names only when player has visited the town
-* Add forest as land area
-* Add Woodcamp in forest as new town
-* Add more goods (wood)
 * Support smaller and larger towns. Later towns have more goods to trade and their sprite has more houses
 * Improve image of sailing ship
 * Add Player.global_position and Player.tile_map_position to debug screen
@@ -21,6 +18,7 @@
 
 
 # Next
+* Create Serialization class for Player, ProcGenWorld and TradingSystem to reduce code and resposibility for these classes
 * Add border of water around world
 * Player moves slower through forest
 * Smaller ships decade faster
