@@ -16,3 +16,4 @@
 
 # To-Dos
 * Test when player saves on water
+* Update SaveManager._collect_save_data
