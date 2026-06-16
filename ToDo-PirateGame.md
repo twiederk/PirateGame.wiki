@@ -2,8 +2,8 @@
 
 ## Business
 * [x] Add forest as land area
+* [x] Add more goods (wood)
 * [ ] Add Woodcamp in forest as new town
-* [ ] Add more goods (wood)
 
 
 
@@ -12,5 +12,4 @@
 
 
 # To-Dos
-* Reduce size of tree and palm tree
-* Use other noise function for tree
+* Wood camp should ony appear in forest
