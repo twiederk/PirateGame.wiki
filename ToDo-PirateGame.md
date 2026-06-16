@@ -3,7 +3,7 @@
 ## Business
 * [x] Add forest as land area
 * [x] Add more goods (wood)
-* [ ] Add Woodcamp in forest as new town
+* [x] Add Woodcamp in forest as new town
 
 
 
@@ -12,4 +12,3 @@
 
 
 # To-Dos
-* Wood camp should ony appear in forest
