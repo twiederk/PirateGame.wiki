@@ -12,3 +12,5 @@
 
 
 # To-Dos
+* Reduce size of tree and palm tree
+* Use other noise function for tree
