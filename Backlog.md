@@ -8,13 +8,13 @@
 * Display player inventory (gold, goods, ship)
 * Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
 * Bug: When coast is north the player can't disembark ship
-* Add Player.global_position and Player.tile_map_position to debug screen
 * Create command line to export project
 * Allow vscode to execute tests
 * Allow vscode to start the game
 
 
 # Next
+* Add Player.global_position and Player.tile_map_position to debug screen
 * Hide Ship table when town offers no ships
 * Generate background images for towns with AI
 * Habor and farm should have different images
