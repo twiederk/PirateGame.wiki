@@ -5,7 +5,8 @@
 * [x] Player moves to fast on land (reduce `LAND_SPEED`)
 * [x] Display message when game is saved
 * [ ] Save/load inventory of player
-* [ ] Save/load game_time, accumulation and inventory of towns
+* [x] Save/load inventory of towns
+* [ ] Save/load game_time, accumulation of trading system
 
 
 
