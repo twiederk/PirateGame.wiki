@@ -1,6 +1,9 @@
 # Requirements
 
 ## Business
+* [ ] Add forest as land area
+* [ ] Add Woodcamp in forest as new town
+* [ ] Add more goods (wood)
 
 
 
