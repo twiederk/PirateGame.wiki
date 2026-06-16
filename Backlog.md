@@ -4,20 +4,22 @@
 # Now
 * Display town names on map
 * Display town names only when player has visited the town
-* Support smaller and larger towns. Later towns have more goods to trade and their sprite has more houses
-* Improve image of sailing ship
-* Add Player.global_position and Player.tile_map_position to debug screen
-* Generate background images for towns with AI
-* Habor and farm should have different images
+* Add promotion system with new titles
+* Display player inventory (gold, goods, ship)
 * Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
 * Bug: When coast is north the player can't disembark ship
-* Display player inventory (gold, goods, ship)
-* Hide Ship table when town offers no ships
+* Add Player.global_position and Player.tile_map_position to debug screen
 * Create command line to export project
-
+* Allow vscode to execute tests
+* Allow vscode to start the game
 
 
 # Next
+* Hide Ship table when town offers no ships
+* Generate background images for towns with AI
+* Habor and farm should have different images
+* Support smaller and larger towns. Later towns have more goods to trade and their sprite has more houses
+* Improve image of sailing ship
 * Create Serialization class for Player, ProcGenWorld and TradingSystem to reduce code and resposibility for these classes
 * Add border of water around world
 * Player moves slower through forest
@@ -54,13 +56,13 @@
 * Add Godot CLI to allow AI to execute test
 
 # Later
+* Add animation of shaking trees when player moves through forest
 * Use only one tileset for all terrains (see [
 Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.youtube.com/watch?v=qqBhzkUiIKM))
 * Add fog of war
 * Replace Town_Menu with real town map
 * Add more place to explore on map (treasure, cities of different size, ancient sites, lost places)
 * Add battle system battle system (land and water)
-* Add promotion system with new titles
 * Add NPC player which also journey in the world and get titles. They compete with the player for titles.
 * Add rivers
 * Add appliction icon
