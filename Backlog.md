@@ -1,4 +1,10 @@
 # New
+* When player starts in habor, it is ensured that he could by a ship.
+* Title
+  * Händler, Großhändler based on Gold
+  * Kaptän, Kapitän zur See based on Ship
+  * Herr, Baron, Graf, Fürst, Großfürst, Kurfürst, König based on buildings
+* Join German game development community
 
 
 # Now
