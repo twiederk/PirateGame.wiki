@@ -1,16 +1,9 @@
 # New
 * When player starts in habor, it is ensured that he could by a ship.
-* Title
-  * Händler, Großhändler based on Gold
-  * Kaptän, Kapitän zur See based on Ship
-  * Herr, Baron, Graf, Fürst, Großfürst, Kurfürst, König based on buildings
 * Join German game development community
 
 
 # Now
-* Display town names on map
-* Display town names only when player has visited the town
-* Add promotion system with new titles
 * Display player inventory (gold, goods, ship)
 * Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
 * Bug: When coast is north the player can't disembark ship
