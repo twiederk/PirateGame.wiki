@@ -1,6 +1,4 @@
 # New
-* When player starts in habor, it is ensured that he could by a ship.
-* Join German game development community
 
 
 # Now
@@ -10,9 +8,11 @@
 * Create command line to export project
 * Allow vscode to execute tests
 * Allow vscode to start the game
+* Join German game development community
 
 
 # Next
+* When player starts in habor, it is ensured that he could by a ship.
 * Add Player.global_position and Player.tile_map_position to debug screen
 * Hide Ship table when town offers no ships
 * Generate background images for towns with AI
@@ -31,6 +31,7 @@
 * The player can add buildings to a town (Kontor, Kirche, Kathedrale, Dom, Rathaus, ...).
   * Adding buildings increases the rank of the player.
   * The player can increase the size of the city by adding buildings
+* Add Titles based on buildings: Herr, Baron, Graf, Fürst, Großfürst, Kurfürst, König 
 * The Kontor allows the player to store goods
 * Player starts in a town. Does the player need a home town?
 * Cover Trading.simulation with unit tests
@@ -53,6 +54,8 @@
 * Add treasure
 * Create claude structure and files
 * Add Godot CLI to allow AI to execute test
+
+
 
 # Later
 * Add animation of shaking trees when player moves through forest
