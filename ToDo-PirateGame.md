@@ -10,10 +10,9 @@
 
 
 ## Technical
-
+* [ ] Create agent to create implementation plan
 
 
 # To-Dos
-* Checklist ‐ Develope next release
-* Implementation plan for town names
+* Checklist ‐ Develop next release
 * Implementation plan for promotion system
