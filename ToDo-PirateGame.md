@@ -16,3 +16,4 @@
 # To-Dos
 * Checklist ‐ Develop next release
 * Implementation plan for promotion system
+* Review feature planner agent
