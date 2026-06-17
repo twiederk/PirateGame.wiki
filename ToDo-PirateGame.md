@@ -14,3 +14,6 @@
 
 
 # To-Dos
+* Checklist ‐ Develope next release
+* Implementation plan for town names
+* Implementation plan for promotion system
