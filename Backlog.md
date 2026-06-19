@@ -1,5 +1,5 @@
 # New
-
+* Reduce price of wood to same as fish
 
 
 # Now
