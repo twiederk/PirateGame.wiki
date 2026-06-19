@@ -1,4 +1,7 @@
 # New
+* Feedback: Forest areas are to large
+* Feedback: Forest looks monotonous
+
 
 
 # Now
