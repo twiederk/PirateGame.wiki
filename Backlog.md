@@ -1,10 +1,11 @@
 # New
-* Feedback: Forest areas are to large
-* Feedback: Forest looks monotonous
 
 
 
 # Now
+* Add promotion system with new titles
+  * based on Gold: Händler, Großhändler
+  * based on Ship: Kaptän, Kapitän zur See
 * Display player inventory (gold, goods, ship)
 * Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
 * Bug: When coast is north the player can't disembark ship
@@ -15,6 +16,7 @@
 
 
 # Next
+* Forest looks monotonous
 * When player starts in habor, it is ensured that he could by a ship.
 * Add Player.global_position and Player.tile_map_position to debug screen
 * Hide Ship table when town offers no ships
