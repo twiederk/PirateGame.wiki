@@ -1,5 +1,6 @@
 # New
-
+* Allow the player to choose between his ships
+* The player should die
 
 
 # Now
