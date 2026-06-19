@@ -3,11 +3,7 @@
 
 
 # Now
-* Add promotion system with new titles
-  * based on Gold: Händler, Großhändler
-  * based on Ship: Kaptän, Kapitän zur See
 * Display player inventory (gold, goods, ship)
-* Bug: When player enters habor by boat and exits the city the state must be again BOAT, but it is LAND => use TDD here!!!
 * Bug: When coast is north the player can't disembark ship
 * Create command line to export project
 * Allow vscode to execute tests
