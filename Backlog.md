@@ -60,6 +60,12 @@
 
 
 # Later
+* Add more ships and titles
+  * Kapitän -> Schaluppe
+  * Kapitän zur See -> Brigantine
+  * Flottenkapitän -> Fregatte
+  * Admiral -> Linienschiff
+  * Großadmiral -> mehrere Schiffe / Flotte
 * Add animation of shaking trees when player moves through forest
 * Use only one tileset for all terrains (see [
 Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.youtube.com/watch?v=qqBhzkUiIKM))
