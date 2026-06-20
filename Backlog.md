@@ -1,4 +1,5 @@
 # New
+* The player can get raided during travel (robbers at land, pirates at sea)
 * Allow the player to choose between his ships
 * The player should die
 
