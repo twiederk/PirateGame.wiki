@@ -1,11 +1,10 @@
 # New
-* Support German and English
-* The player can get raided during travel (robbers at land, pirates at sea)
-* Allow the player to choose between his ships
-* The player should die
 
 
 # Now
+* Center PromotionWidget on top
+* Add paper-like background to Promotion Widget
+* Add promotions based on ship
 * Display player inventory (gold, goods, ship)
 * Bug: When coast is north the player can't disembark ship
 * Create command line to export project
@@ -62,6 +61,11 @@
 
 
 # Later
+* Support German and English
+* The player can get raided during travel (robbers at land, pirates at sea)
+* Allow the player to choose between his ships
+* The player should die
+* Family history/background
 * Add more ships and titles
   * Kapitän -> Schaluppe
   * Kapitän zur See -> Brigantine
@@ -79,5 +83,3 @@ Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.yout
 * Add rivers
 * Add appliction icon
 * Use own terrains from other games
-* Add GUT for tests
-
