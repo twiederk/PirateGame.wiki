@@ -2,9 +2,6 @@
 
 
 # Now
-* Center PromotionWidget on top
-* Add paper-like background to Promotion Widget
-* Add promotions based on ship
 * Display player inventory (gold, goods, ship)
 * Bug: When coast is north the player can't disembark ship
 * Create command line to export project
