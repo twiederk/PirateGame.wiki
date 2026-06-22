@@ -33,14 +33,12 @@
 * Add Town.stock_limit
 * The collision sprite of the ship doesn't match the sprite of the player
 * Should there be a max number for stock of towns?
-* Improve collision of tiles for coast
 * Improve drawing of tiles for coast
 * Add new Mine in mountains as new town
 * Bug: More than one town can be in same location
 * Bug: Starting position in town
 * Bug: Starting position in cliff
 * Bug: Starting position in tree
-* Bug: Player can leave screen if land reaches to lower (south) border, maybe same is possible for right (east)
 * Add fish to water, which can be collected by player
 * Add day and night cycle. At night the player can't see where to travel, but towns and other caravans can have lights.
 * Add page to display game controls (ESC -> quit; E -> board/disemark ship, w/a/s/d and arrow key for movement)
@@ -48,7 +46,6 @@
 * Add overview map
 * Add treasure
 * Create claude structure and files
-* Add Godot CLI to allow AI to execute test
 
 
 
