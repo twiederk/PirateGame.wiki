@@ -2,7 +2,7 @@
 
 
 # Now
-* Display player inventory (gold, goods, ship)
+* Display player inventory (gold, goods, ranks, ship)
 * Bug: When coast is north the player can't disembark ship
 * Create command line to export project
 * Allow vscode to execute tests
