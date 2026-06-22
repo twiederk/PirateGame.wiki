@@ -8,13 +8,8 @@
 * Allow vscode to execute tests
 ```
 C:\Users\IN57KC\data\Programme\Godot\Godot_v4.6-stable_win64.exe
-
-
 "C:\Users\IN57KC\data\Programme\Godot\Godot_v4.6-stable_win64.exe" --path . --headless --script addons/gut/gut_cmdln.gd -gdir=test/ -gtest=test_player.gd -gexit
-
-
 "C:\Users\IN57KC\data\Programme\Godot\Godot_v4.6-stable_win64.exe" --path . --headless --script addons/gut/gut_cmdln.gd -- -gdir=test/ -gtest=test_player -gexit
-
 C:\Users\IN57KC\data\Programme\Godot\Godot_v4.6-stable_win64.exe --path . --headless --script gut_cmdln.gd -- -gdir=test/ -gtest=test_player -gexit
 ```
 * Allow vscode to start the game
