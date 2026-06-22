@@ -2,6 +2,9 @@
 
 
 # Now
+* Add fish to water, which can be collected by player
+* The player can get raided during travel (robbers at land, pirates at sea)
+* Allow the player to choose between his ships
 * Create Serialization class for Player, ProcGenWorld and TradingSystem to reduce code and resposibility for these classes
 * Add border of water around world
 * Improve collision of tiles for coast
@@ -13,9 +16,7 @@
 * Add Titles based on buildings: Herr, Baron, Graf, Fürst, Großfürst, Kurfürst, König 
 * Allow to buy wagons to increase capacity of player
 * Support smaller and larger towns. Later towns have more goods to trade and their sprite has more houses
-* Add fish to water, which can be collected by player
-* The player can get raided during travel (robbers at land, pirates at sea)
-* Allow the player to choose between his ships
+
 
 
 
