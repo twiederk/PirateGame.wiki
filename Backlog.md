@@ -2,7 +2,6 @@
 
 
 # Now
-* Add fish to water, which can be collected by player
 * The player can get raided during travel (robbers at land, pirates at sea)
 * Allow the player to choose between his ships
 * Create Serialization class for Player, ProcGenWorld and TradingSystem to reduce code and resposibility for these classes
