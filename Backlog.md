@@ -2,12 +2,8 @@
 
 
 # Now
-* Join German game development community
-* Forest looks monotonous
-* Add animation of shaking trees when player moves through forest
 * Create Serialization class for Player, ProcGenWorld and TradingSystem to reduce code and resposibility for these classes
 * Add border of water around world
-* Improve image of sailing ship
 * Improve collision of tiles for coast
 * Bug: When coast is north the player can't disembark ship
 * Add Town.stock_limit
@@ -24,6 +20,7 @@
 
 
 # Next
+* Join German game development community
 * Add application icon
 * Add battle system battle system (land and water)
 * Add overview map
