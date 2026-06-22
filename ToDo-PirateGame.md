@@ -2,6 +2,7 @@
 
 ## Business
 * [ ] Display player inventory (gold, goods, ranks, ship)
+* [ ] Improve collision of tiles for coast
 * [ ] Bug: When coast is north the player can't disembark ship
 
 
