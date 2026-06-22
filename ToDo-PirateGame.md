@@ -1,7 +1,9 @@
 # Requirements
 
 ## Business
-* [x] Display player inventory (gold, goods, ranks, ship)
+* Improve image of sailing ship
+* Forest looks monotonous
+* Add animation of shaking trees when player moves through forest
 
 
 
