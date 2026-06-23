@@ -15,6 +15,8 @@
 
 
 # To-Dos
-* TradingSystem.simulation only generate goods missing to max size of goods
+* Test if fish gets only generated on shallow and deep water
+* Test if only the necessary number of fish gets generated
+* Remove print statements
 * Save and load goods based on goods node of ProcGenWorld
   * ProcGenWorld.spawn_accumulator
