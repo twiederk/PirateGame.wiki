@@ -13,5 +13,4 @@
 
 
 # To-Dos
-* Save and load goods based on goods node of ProcGenWorld
-  * ProcGenWorld.spawn_accumulator
+* Finish implementation of ProcGenWorld.set_save_data
