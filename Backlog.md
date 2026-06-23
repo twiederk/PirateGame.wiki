@@ -8,6 +8,7 @@
 * The player can get raided during travel (robbers at land, pirates at sea)
 * Allow the player to choose between his ships
 * Create Serialization class for Player, ProcGenWorld and TradingSystem to reduce code and resposibility for these classes
+* Add animation of shaking trees when player moves through forest
 * Add border of water around world
 * Improve collision of tiles for coast
 * Bug: When coast is north the player can't disembark ship
