@@ -1,4 +1,7 @@
 # New
+* Add natural disasters like earth quake and flood, which can change the world map
+* Add desasters for cities like disease
+
 
 
 # Now
