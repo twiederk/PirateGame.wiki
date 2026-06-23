@@ -5,8 +5,6 @@
 * [x] Improve image of sailing ship
 * [x] Add 2nd tree tile to avoid forest looking monotonues
 * [x] Cleanup world tileset
-* [ ] Add animation of shaking trees when player moves through forest
-
 
 
 
