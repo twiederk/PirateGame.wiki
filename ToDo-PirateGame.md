@@ -15,8 +15,6 @@
 
 
 # To-Dos
-* ProcGenWorld.generate_goods
-  * has max size of goods to generate
-  * Add goods below goods node
+* Place fish on water
 * TradingSystem.simulation only generate goods missing to max size of goods
 * Save and load goods based on goods node of ProcGenWorld
