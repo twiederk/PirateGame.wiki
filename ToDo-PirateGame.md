@@ -13,8 +13,5 @@
 
 
 # To-Dos
-* Test if fish gets only generated on shallow and deep water
-* Test if only the necessary number of fish gets generated
-* Remove print statements
 * Save and load goods based on goods node of ProcGenWorld
   * ProcGenWorld.spawn_accumulator
