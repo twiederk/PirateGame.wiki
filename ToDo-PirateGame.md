@@ -15,6 +15,5 @@
 
 
 # To-Dos
-* Place fish on water
 * TradingSystem.simulation only generate goods missing to max size of goods
 * Save and load goods based on goods node of ProcGenWorld
