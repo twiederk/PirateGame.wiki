@@ -1,5 +1,7 @@
 # New
-* Play success sound when player achieves new rank, buys good or ship
+* Play success sound when player achieves new rank, buys good or ship, collects fish
+* Display message when player collects fish
+
 
 
 
