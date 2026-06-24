@@ -4,6 +4,9 @@
 * [ ] Add grain to be collected by the player
 * [ ] Allow the player to choose between his ships
 * [ ] Bug: When game is loaded a promotion message based on gold is displayed
+* [ ] Display message when player collects fish
+* [ ] Replace town name "Clausthal-Zellerfeld"
+* [ ] Place more fish in deep water
 
 
 
