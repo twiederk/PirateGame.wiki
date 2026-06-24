@@ -1,4 +1,5 @@
 # New
+* Play success sound when player achieves new rank, buys good or ship
 
 
 
