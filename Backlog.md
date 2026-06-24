@@ -1,17 +1,9 @@
 # New
-* Add natural disasters like earth quake and flood, which can change the world map
-* Add desasters for cities like disease
-* Refactore `ProcGenWorld.set_save_data` and create `_restore_good_inventory_from_save` function
-* Add grain to `generate_goods` method
-* Add test to set_save_data on `TransferSystem` and `ProcGenWorld` when save_data is missing (see `test_player.test_set_save_data_missing_data_use_defaults`)
-* Bug: When game is loaded a promotion message based on gold is displayed
 
 
 
 # Now
 * The player can get raided during travel (robbers at land, pirates at sea)
-* Allow the player to choose between his ships
-* Create Serialization class for Player, ProcGenWorld and TradingSystem to reduce code and resposibility for these classes
 * Add animation of shaking trees when player moves through forest
 * Add border of water around world
 * Improve collision of tiles for coast
@@ -61,6 +53,8 @@
 
 
 # Later
+* Add natural disasters like earth quake and flood, which can change the world map
+* Add desasters for cities like disease
 * Smaller ships decade faster
 * Support German and English
 * The player should die
