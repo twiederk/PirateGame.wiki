@@ -6,7 +6,7 @@
 * [ ] Bug: When game is loaded a promotion message based on gold is displayed
 * [ ] Display message when player collects fish
 * [ ] Replace town name "Clausthal-Zellerfeld"
-* [ ] Place more fish in deep water
+* [x] Place more fish in deep water
 
 
 
