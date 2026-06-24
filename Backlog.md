@@ -1,6 +1,9 @@
 # New
 * Add natural disasters like earth quake and flood, which can change the world map
 * Add desasters for cities like disease
+* Refactore `ProcGenWorld.set_save_data` and create `_restore_good_inventory_from_save` function
+* Add grain to `generate_goods` method
+* Bug: When game is loaded a promotion message based on gold is displayed
 
 
 
