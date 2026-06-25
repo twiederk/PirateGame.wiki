@@ -22,8 +22,7 @@
 
 
 # To-Dos
-* Add global MessageBus
-* Replace PromotionWidget with MessageWidget.
-* MessageWidget displays promotion messages and good messages
-* MessageWidget supports different background colors
+* Draw grain sprite
+* Allow different sprites for good.tscn
+* Save and load different goods
 
