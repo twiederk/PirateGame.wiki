@@ -1,12 +1,12 @@
 # Requirements
 
 ## Business
+* [x] Place more fish in deep water
+* [x] Display message when player collects fish
 * [ ] Add grain to be collected by the player
 * [ ] Allow the player to choose between his ships
 * [ ] Bug: When game is loaded a promotion message based on gold is displayed
-* [ ] Display message when player collects fish
 * [ ] Replace town name "Clausthal-Zellerfeld"
-* [x] Place more fish in deep water
 
 
 
