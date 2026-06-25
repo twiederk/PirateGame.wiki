@@ -2,6 +2,7 @@
 * Why have towns disappeared? 3044944575
 * Play success sound when player achieves new rank, buys good or ship, collects fish
 * Bug player can collect fish, even when Lagerraum is full
+* Goods should spawn outside of player view field
 
 
 
