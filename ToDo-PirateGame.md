@@ -22,9 +22,8 @@
 
 
 # To-Dos
-* [ ] Create `TradingSystemSerializer`
-* [ ] Create `PlayerSerializer`
-* [ ] Create `ProcGenWorldSerializer`
+* Create `PlayerSerializer`
+* Create `ProcGenWorldSerializer`
 * Draw grain sprite
 * Draw wood sprite
 * Allow different sprites for good.tscn
