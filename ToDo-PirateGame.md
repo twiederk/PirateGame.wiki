@@ -23,5 +23,6 @@
 # To-Dos
 * Add global MessageBus
 * Replace PromotionWidget with MessageWidget.
-* MessageWidget displays promotion messages and good massages
+* MessageWidget displays promotion messages and good messages
+* MessageWidget supports different background colors
 
