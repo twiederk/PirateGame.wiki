@@ -11,7 +11,7 @@
 
 
 ## Technical
-* [ ] Play the game
+* [x] Play the game
 * [ ] Create Serialization class for Player, ProcGenWorld and TradingSystem to reduce code and resposibility for these classes
 * [ ] Refactore `ProcGenWorld.set_save_data` and create `_restore_good_inventory_from_save` function
 * [ ] Add test to set_save_data on `TransferSystem` and `ProcGenWorld` when save_data is missing (see `test_player.test_set_save_data_missing_data_use_defaults`)
