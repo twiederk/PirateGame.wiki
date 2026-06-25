@@ -21,4 +21,7 @@
 
 
 # To-Dos
+* Add global MessageBus
+* Replace PromotionWidget with MessageWidget.
+* MessageWidget displays promotion messages and good massages
 
