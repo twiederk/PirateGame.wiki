@@ -1,5 +1,6 @@
 # New
 * Play success sound when player achieves new rank, buys good or ship, collects fish
+* Bug player can collect fish, even when Lagerraum is full
 
 
 
