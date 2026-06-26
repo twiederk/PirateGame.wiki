@@ -10,6 +10,7 @@
 
 # Now
 * The player can get raided during travel (robbers at land, pirates at sea)
+* Add overview map
 * Add animation of shaking trees when player moves through forest
 * Add border of water around world
 * Improve collision of tiles for coast
@@ -29,7 +30,6 @@
 * Join German game development community
 * Add application icon
 * Add battle system battle system (land and water)
-* Add overview map
 * Add treasure
 * Create command line to export project
 * Allow vscode to start the game
