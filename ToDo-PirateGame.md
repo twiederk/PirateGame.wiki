@@ -24,6 +24,5 @@
 # To-Dos
 * Draw grain sprite
 * Draw wood sprite
-* Allow different sprites for good.tscn
 * Save and load different goods
 
