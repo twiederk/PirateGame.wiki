@@ -5,7 +5,7 @@
 * [x] Display message when player collects fish
 * [x] Replace town name "Clausthal-Zellerfeld"
 * [x] Add grain to be collected by the player
-* [ ] Allow the player to choose between his ships
+* [x] Allow the player to choose between his ships
 
 
 
