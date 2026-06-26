@@ -30,7 +30,6 @@
 * Add overview map
 * Add treasure
 * Create command line to export project
-* Allow vscode to execute tests
 * Allow vscode to start the game
 * Player starts in a town. Does the player need a home town?
 * When player starts in habor, it is ensured that he could by a ship.
