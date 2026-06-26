@@ -3,6 +3,7 @@
 * Play success sound when player achieves new rank, buys good or ship, collects fish
 * Bug player can collect fish, even when Lagerraum is full
 * Goods should spawn outside of player view field
+* Bug: When game is loaded a promotion message based on gold is displayed
 
 
 
