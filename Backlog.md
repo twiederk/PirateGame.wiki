@@ -4,6 +4,7 @@
 * Bug player can collect fish, even when Lagerraum is full
 * Goods should spawn outside of player view field
 * Bug: When game is loaded a promotion message based on gold is displayed
+* Bug: MessageWidget blocks mouse input
 
 
 
