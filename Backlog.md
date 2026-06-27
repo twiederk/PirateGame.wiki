@@ -1,15 +1,11 @@
 # New
-* Support keyboard in inventory screen
-* Why have towns disappeared? 3044944575
-* Play success sound when player achieves new rank, buys good or ship, collects fish
-* Bug player can collect fish, even when Lagerraum is full
-* Goods should spawn outside of player view field
-* Bug: When game is loaded a promotion message based on gold is displayed
 
 
 
 # Now
-* The player can get raided during travel (robbers at land, pirates at sea)
+* Play success sound when player achieves new rank, buys good or ship, collects fish
+* Goods should spawn outside of player view field
+* Why have towns disappeared? 3044944575
 * Add overview map
 * Add animation of shaking trees when player moves through forest
 * Add border of water around world
@@ -27,6 +23,7 @@
 
 
 # Next
+* Bug: When game is loaded a promotion message based on gold is displayed
 * Join German game development community
 * Add application icon
 * Add battle system battle system (land and water)
