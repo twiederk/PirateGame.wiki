@@ -2,6 +2,7 @@
 * Add a storm which can hit the player (on sea and on land)
 * Rename `_on_town_tile_town_entered` to `_on_town_entered`
 * Rename `_on_town_menu_town_left` to `_on_town_left`
+* Place raiders evenly distributed across ProcGenWorld (see book Next Level)
 
 
 # Now
