@@ -1,4 +1,5 @@
 # New
+* Towns could build own buildings based on there goods, involving the city to next level
 * Display fighting animation, when raider captures player, like in comics
 * Add a storm which can hit the player (on sea and on land)
 * Rename `_on_town_tile_town_entered` to `_on_town_entered`
