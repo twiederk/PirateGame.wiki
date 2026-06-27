@@ -1,5 +1,5 @@
 # New
-
+* Add a storm which can hit the player (on sea and on land)
 
 
 # Now
