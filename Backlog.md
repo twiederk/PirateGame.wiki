@@ -1,5 +1,6 @@
 # New
 * Add a storm which can hit the player (on sea and on land)
+* Game should stop when inventory screen is shown like when player.state == IN_TOWN
 
 
 # Now
