@@ -1,4 +1,6 @@
 # New
+* The player can buy horse, horse and cart to move faster and carry more
+* Everyone moves slower
 * Raider does not move when inventory screen is shown (pause mode)
 * Reduce zoom out to 1.2
 * Towns could build own buildings based on there goods, involving the city to next level
