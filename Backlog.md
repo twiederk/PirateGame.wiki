@@ -12,7 +12,7 @@
 * Search for
   * Godot world map system
   * Godot overview map
-  * Godot strategic map".
+  * Godot strategic map
 
 # Now
 * Play success sound when player achieves new rank, buys good or ship, collects fish
