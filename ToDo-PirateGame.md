@@ -15,5 +15,7 @@
 
 
 # To-Dos
-
+* update position of player on minimap
+* game pause when minimap is shown
+* display towns on minimap
 
