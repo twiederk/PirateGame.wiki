@@ -1,24 +1,12 @@
 # New
-* The player can buy horse, horse and cart to move faster and carry more
-* Everyone moves slower
-* Raider does not move when inventory screen is shown (pause mode)
-* Reduce zoom out to 1.2
-* Towns could build own buildings based on there goods, involving the city to next level
-* Display fighting animation, when raider captures player, like in comics
-* Add a storm which can hit the player (on sea and on land)
-* Rename `_on_town_tile_town_entered` to `_on_town_entered`
-* Rename `_on_town_menu_town_left` to `_on_town_left`
-* Place raiders evenly distributed across ProcGenWorld (see book Next Level)
-* Search for
-  * Godot world map system
-  * Godot overview map
-  * Godot strategic map
 
 # Now
+* Everyone moves slower
+* Display fighting animation, when raider captures player, like in comics
+* Place raiders evenly distributed across ProcGenWorld (see book Next Level)
 * Play success sound when player achieves new rank, buys good or ship, collects fish
 * Goods should spawn outside of player view field
 * Why have towns disappeared? 3044944575
-* Add overview map
 * Add animation of shaking trees when player moves through forest
 * Add border of water around world
 * Improve collision of tiles for coast
@@ -35,6 +23,8 @@
 
 
 # Next
+* Towns could build own buildings based on there goods, involving the city to next level
+* The player can buy horse, horse and cart to move faster and carry more
 * Bug: When game is loaded a promotion message based on gold is displayed
 * Join German game development community
 * Add application icon
@@ -67,6 +57,7 @@
 
 
 # Later
+* Add a storm which can hit the player (on sea and on land)
 * Add natural disasters like earth quake and flood, which can change the world map
 * Add desasters for cities like disease
 * Smaller ships decade faster
