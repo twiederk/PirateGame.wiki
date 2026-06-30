@@ -1,7 +1,7 @@
 # New
 
 # Now
-* Everyone moves slower
+* Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
 * Display fighting animation, when raider captures player, like in comics
 * Place raiders evenly distributed across ProcGenWorld (see book Next Level)
 * Play success sound when player achieves new rank, buys good or ship, collects fish
