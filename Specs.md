@@ -1,3 +1,11 @@
+# Technical
+* World map
+  * width: 200
+  * height: 200
+* viewport
+  * width: 640 px
+  * height: 480 px
+
 # Seeds
 | Seed  | Description |
 | -------- | ------- |
