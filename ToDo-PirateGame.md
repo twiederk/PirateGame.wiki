@@ -17,8 +17,12 @@
 # To-Dos
 * display towns on minimap
   * draw towns directly on minimap image
+  * draw towns in light brown
+  * Add TILE_SIZE / 2 to town postion to place them directly on a tile
 * game pause when minimap is shown
 * rename mini_map files to minimap, maybe even class MiniMap to Minimap
 * Improve animated sprite of minimap player: 100% red, larger circle
+
+
 
 
