@@ -15,7 +15,6 @@
 
 
 # To-Dos
-* Improve animated sprite of minimap player: 100% red, larger circle
 * display towns on minimap
   * draw towns directly on minimap image
   * draw towns in light brown
