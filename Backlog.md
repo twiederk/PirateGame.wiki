@@ -1,4 +1,5 @@
 # New
+* Player should not be robbed at the beginning of the game
 
 # Now
 * Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
