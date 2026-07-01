@@ -1,5 +1,6 @@
 # New
 * Player should not be robbed at the beginning of the game
+* Add TILE_SIZE / 2 to town postion to place them directly on a tile
 
 # Now
 * Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
