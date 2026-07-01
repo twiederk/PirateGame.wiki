@@ -16,6 +16,9 @@
 
 # To-Dos
 * display towns on minimap
+  * draw towns directly on minimap image
 * game pause when minimap is shown
+* rename mini_map files to minimap, maybe even class MiniMap to Minimap
+* Improve animated sprite of minimap player: 100% red, larger circle
 
 
