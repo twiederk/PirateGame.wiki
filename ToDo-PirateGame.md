@@ -15,7 +15,7 @@
 
 
 # To-Dos
-* Player position must only updated when map is shown
+* Improve animated sprite of minimap player: 100% red, larger circle
 * display towns on minimap
   * draw towns directly on minimap image
   * draw towns in light brown
@@ -26,7 +26,7 @@
     * stop calling TradingSystem.simulation, ProcGenWorld.simulation
     * stop executing player movement, raider movement
 * rename mini_map files to minimap, maybe even class MiniMap to Minimap
-* Improve animated sprite of minimap player: 100% red, larger circle
+
 
 
 
