@@ -1,7 +1,6 @@
 # Requirements
 
 ## Business
-* [x] Add overview map
 
 
 
