@@ -1,4 +1,5 @@
 # New
+* The world map should be decided in blocks. This blocks can then be used to hide the map and to place raiders equally across the map
 * Display visited towns differently on minimap, maybe with name
 * Add town to `test_proc_world_gen.test_generate_minimap`
 * rename mini_map files to minimap, even class MiniMap to Minimap
