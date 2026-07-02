@@ -1,4 +1,5 @@
 # New
+* Add town to `test_proc_world_gen.test_generate_minimap`
 * rename mini_map files to minimap, even class MiniMap to Minimap
 * Player should not be robbed at the beginning of the game
 * game pause when minimap is shown
