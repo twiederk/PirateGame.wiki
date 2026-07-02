@@ -1,5 +1,10 @@
 # New
 * Player should not be robbed at the beginning of the game
+* game pause when minimap is shown
+  * game pause is only for pause menu
+  * add additional flag/enum for simulation_pause and use it for town, inventory, minimap
+    * stop calling TradingSystem.simulation, ProcGenWorld.simulation
+    * stop executing player movement, raider movement
 
 
 
