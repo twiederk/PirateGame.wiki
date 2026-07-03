@@ -3,18 +3,8 @@
 * Bug: At border of map player can sail into forest, because grass tiles are directly at the coast
 * The world map should be decided in blocks. This blocks can then be used to hide the map and to place raiders equally across the map
 * Display visited towns differently on minimap, maybe with name
-* Add town to `test_proc_world_gen.test_generate_minimap`
-* rename mini_map files to minimap, even class MiniMap to Minimap
 * Player should not be robbed at the beginning of the game
-* game pause when minimap is shown
-  * game pause is only for pause menu
-  * add additional flag/enum for simulation_pause and use it for town, inventory, minimap
-    * stop calling TradingSystem.simulation, ProcGenWorld.simulation
-    * stop executing player movement, raider movement
-* Raider does not move when inventory screen is shown (pause mode)
-* Reduce zoom out to 1.2
-* Rename `_on_town_tile_town_entered` to `_on_town_entered`
-* Rename `_on_town_menu_town_left` to `_on_town_left`
+
 
 
 # Now
