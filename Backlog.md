@@ -1,18 +1,17 @@
 # New
-* The world map should be decided in blocks. This blocks can then be used to hide the map and to place raiders equally across the map
-* Player should not be robbed at the beginning of the game
-
 
 
 # Now
-* save and load raiders
-* Moutains/cliff should be grey and white
-* Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
-* Display fighting animation, when raider captures player, like in comics
+* The world map should be decided in blocks. This blocks can then be used to hide the map and to place raiders equally across the map
 * Place raiders evenly distributed across ProcGenWorld (see book Next Level)
 * Play success sound when player achieves new rank, buys good or ship, collects fish
-* Goods should spawn outside of player view field
-* Why have towns disappeared? 3044944575
+* save and load raiders
+* Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
+
+
+
+
+# Next
 * Add animation of shaking trees when player moves through forest
 * Add border of water around world
 * Improve collision of tiles for coast
@@ -24,11 +23,6 @@
 * Add Titles based on buildings: Herr, Baron, Graf, Fürst, Großfürst, Kurfürst, König 
 * Allow to buy wagons to increase capacity of player
 * Support smaller and larger towns. Later towns have more goods to trade and their sprite has more houses
-
-
-
-
-# Next
 * Display visited towns differently on minimap, maybe with name
 * Bug: At border of map player can sail into forest, because grass tiles are directly at the coast
 * Towns could build own buildings based on there goods, involving the city to next level
@@ -38,8 +32,6 @@
 * Add application icon
 * Add battle system battle system (land and water)
 * Add treasure
-* Create command line to export project
-* Allow vscode to start the game
 * Player starts in a town. Does the player need a home town?
 * When player starts in habor, it is ensured that he could by a ship.
 * Add Player.global_position and Player.tile_map_position to debug screen
