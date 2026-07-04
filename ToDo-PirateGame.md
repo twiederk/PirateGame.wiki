@@ -10,8 +10,8 @@
 
 
 ## Technical
-* [ ] Rename `_on_town_tile_town_entered` to `_on_town_entered`
-* [ ] Rename `_on_town_menu_town_left` to `_on_town_left`
+* [x] Rename `_on_town_tile_town_entered` to `_on_town_entered`
+* [x] Rename `_on_town_menu_town_left` to `_on_town_left`
 * [ ] Add town to `test_proc_world_gen.test_generate_minimap`
 * [ ] rename mini_map files to minimap, even class MiniMap to Minimap
 
