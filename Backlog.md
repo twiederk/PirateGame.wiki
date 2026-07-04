@@ -1,14 +1,12 @@
 # New
-* Moutains/cliff should be grey and white
-* save and load raiders
-* Bug: At border of map player can sail into forest, because grass tiles are directly at the coast
 * The world map should be decided in blocks. This blocks can then be used to hide the map and to place raiders equally across the map
-* Display visited towns differently on minimap, maybe with name
 * Player should not be robbed at the beginning of the game
 
 
 
 # Now
+* save and load raiders
+* Moutains/cliff should be grey and white
 * Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
 * Display fighting animation, when raider captures player, like in comics
 * Place raiders evenly distributed across ProcGenWorld (see book Next Level)
@@ -31,6 +29,8 @@
 
 
 # Next
+* Display visited towns differently on minimap, maybe with name
+* Bug: At border of map player can sail into forest, because grass tiles are directly at the coast
 * Towns could build own buildings based on there goods, involving the city to next level
 * The player can buy horse, horse and cart to move faster and carry more
 * Bug: When game is loaded a promotion message based on gold is displayed
