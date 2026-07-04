@@ -9,8 +9,8 @@
 
 
 ## Technical
-* [ ] Create command line to export project
-* [ ] Allow vscode to start the game
+* [x] Create command line to export project
+* [x] Allow vscode to start the game
 
 
 
