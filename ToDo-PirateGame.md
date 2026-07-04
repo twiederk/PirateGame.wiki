@@ -2,10 +2,7 @@
 
 ## Business
 * [x] Reduce zoom out to 1.2
-* [ ] Simulation pause when town, inventory, minimap is shown
-    * [ ] stop calling TradingSystem.simulation, ProcGenWorld.simulation
-    * [ ] stop executing player movement, raider movement
-  * [ ] game pause is only for pause menu
+* [x] Simulation pause when town, inventory, minimap is shown
 
 
 
