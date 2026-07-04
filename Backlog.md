@@ -1,4 +1,5 @@
 # New
+* Moutains/cliff should be grey and white
 * save and load raiders
 * Bug: At border of map player can sail into forest, because grass tiles are directly at the coast
 * The world map should be decided in blocks. This blocks can then be used to hide the map and to place raiders equally across the map
