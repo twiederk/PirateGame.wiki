@@ -4,7 +4,7 @@
 * [ ] Goods should spawn outside of player view field
 * [ ] Player should not be robbed at the beginning of the game
 * [x] Moutains/cliff should be grey and white
-* [ ] Display fighting animation, when raider captures player, like in comics
+* [x] Display fighting animation, when raider captures player, like in comics
 
 
 
