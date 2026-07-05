@@ -1,8 +1,8 @@
 # Requirements
 
 ## Business
-* [ ] Goods should spawn outside of player view field
-* [ ] Player should not be robbed at the beginning of the game
+* [x] Goods should spawn outside of player view field
+* [x] Player should not be robbed at the beginning of the game
 * [x] Moutains/cliff should be grey and white
 * [x] Display fighting animation, when raider captures player, like in comics
 
