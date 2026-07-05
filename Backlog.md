@@ -1,4 +1,7 @@
 # New
+* ProcGenWorld width and height as export vars
+* TOWN_OFFSET = Vector2i(8, 8)
+* Use town names of Baroque period and
 * Replace ProcGenWorld.get_tile_size() with ProcGenWorld.TILE_SIZE
 * Setting should be: This epoch is called the Baroque period (approx. 1600 to 1750), or more precisely, the Age of Absolutism.
 
