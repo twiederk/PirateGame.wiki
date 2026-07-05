@@ -10,6 +10,7 @@
 
 ## Technical
 * [x] Create command line to export project
+* [x] Create command line to run all GUT test
 * [x] Allow vscode to start the game
 
 
