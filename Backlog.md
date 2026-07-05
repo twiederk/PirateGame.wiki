@@ -1,12 +1,8 @@
 # New
-* Bug: `TradingSystem.simulation()` is not called!? Display info at `DebugScreen`
-* Draw better graphic for corn, like in Dinojagd game
 
 
 
 # Now
-* The world map should be decided in blocks. This blocks can then be used to hide the map and to place raiders equally across the map
-* Place raiders evenly distributed across ProcGenWorld (see book Next Level)
 * Play success sound when player achieves new rank, buys good or ship, collects fish
 * save and load raiders
 * Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
