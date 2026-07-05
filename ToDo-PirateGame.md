@@ -5,6 +5,8 @@
 * [ ] Place raiders evenly distributed across ProcGenWorld (see book Next Level)
 * [ ] Draw better graphic for corn, like in Dinojagd game
 * [ ] Bug: `TradingSystem.simulation()` is not called!? Display info at `DebugScreen`
+  * Number of towns, raiders, goods
+  * Number of simulation runs
 
 
 
