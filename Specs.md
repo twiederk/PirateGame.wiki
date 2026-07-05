@@ -1,7 +1,7 @@
 # Technical
 * World map
-  * width: 200
-  * height: 200
+  * width: 256
+  * height: 192
 * viewport
   * width: 640 px
   * height: 480 px
