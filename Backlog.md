@@ -1,5 +1,6 @@
 # New
 * Replace ProcGenWorld.get_tile_size() with ProcGenWorld.TILE_SIZE
+* Setting should be: This epoch is called the Baroque period (approx. 1600 to 1750), or more precisely, the Age of Absolutism.
 
 
 # Now
