@@ -1,7 +1,7 @@
 # Technical
 * World map
-  * width:  256 [4 * 64]
-  * height: 192 [3 * 64]
+  * width:  256 = `4 * 64`
+  * height: 192 = `3 * 64`
 * viewport
   * width: 640 px
   * height: 480 px
