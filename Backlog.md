@@ -1,5 +1,5 @@
 # New
-
+* Replace ProcGenWorld.get_tile_size() with ProcGenWorld.TILE_SIZE
 
 
 # Now
