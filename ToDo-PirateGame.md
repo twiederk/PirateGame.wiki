@@ -15,7 +15,8 @@
 
 
 # To-Dos
-
+* Squash commits
+* Understand changes
 
 
 
