@@ -1,5 +1,6 @@
 # New
-* Provide prepared maps, like Germany or Europe
+* Flowers grow only in grassland not in forest 
+* Provide prepared maps, like Franconia, Bavaria, Germany or Europe
 * ProcGenWorld width and height as export vars
 * TOWN_OFFSET = Vector2i(8, 8)
 * Use town names of Baroque period and
