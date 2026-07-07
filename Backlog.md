@@ -1,4 +1,5 @@
 # New
+* Analyse if raider can spawn next to the player
 * Implement save and load of reveals minimap sectors
 * Analyse why the minimap reveals more than the viewport of the player displays
 * Place raiders evenly distributed across ProcGenWorld (see book Next Level)
