@@ -1,28 +1,26 @@
 # New
-* Analyse if raider can spawn next to the player
-* Implement save and load of reveals minimap sectors
-* Analyse why the minimap reveals more than the viewport of the player displays
-* Place raiders evenly distributed across ProcGenWorld (see book Next Level)
-* Draw better graphic for corn, like in Dinojagd game
-* Display info at `DebugScreen`. Number of towns, raiders, goods and number of simulation runs
-* Flowers grow only in grassland not in forest 
-* Provide prepared maps, like Franconia, Bavaria, Germany or Europe
+
+
+# Now
 * ProcGenWorld width and height as export vars
 * TOWN_OFFSET = Vector2i(8, 8)
 * Use town names of Baroque period and
 * Replace ProcGenWorld.get_tile_size() with ProcGenWorld.TILE_SIZE
-* Setting should be: This epoch is called the Baroque period (approx. 1600 to 1750), or more precisely, the Age of Absolutism.
-
-
-# Now
+* Draw better graphic for corn, like in Dinojagd game
+* Analyse if raider can spawn next to the player
+* Implement save and load of reveals minimap sectors
+* Implement save and load of raiders
+* Analyse why the minimap reveals more than the viewport of the player displays
 * Play success sound when player achieves new rank, buys good or ship, collects fish
-* save and load raiders
 * Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
 
 
 
 
 # Next
+* Display info at `DebugScreen`. Number of towns, raiders, goods and number of simulation runs
+* Flowers grow only in grassland not in forest 
+* Place raiders evenly distributed across ProcGenWorld (see book Next Level)
 * Add animation of shaking trees when player moves through forest
 * Add border of water around world
 * Improve collision of tiles for coast
@@ -68,6 +66,8 @@
 
 
 # Later
+* Setting should be: This epoch is called the Baroque period (approx. 1600 to 1750), or more precisely, the Age of Absolutism.
+* Provide prepared maps, like Franconia, Bavaria, Germany or Europe
 * Add a storm which can hit the player (on sea and on land)
 * Add natural disasters like earth quake and flood, which can change the world map
 * Add desasters for cities like disease
