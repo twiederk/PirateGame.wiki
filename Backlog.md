@@ -1,4 +1,5 @@
 # New
+* Analyse why the minimap reveals more than the viewport of the player displays
 * Place raiders evenly distributed across ProcGenWorld (see book Next Level)
 * Draw better graphic for corn, like in Dinojagd game
 * Display info at `DebugScreen`. Number of towns, raiders, goods and number of simulation runs
