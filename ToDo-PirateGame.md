@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [ ] The world map should be decided in blocks. This blocks can then be used to hide the map and to place raiders equally across the map
+* [x] The world map should be decided in blocks. This blocks can then be used to hide the map and to place raiders equally across the map
 
 
 
@@ -11,8 +11,7 @@
 
 
 # To-Dos
-* Understand changes
-* Remove debugger warnings
+
 
 
 
