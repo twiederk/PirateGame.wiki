@@ -1,4 +1,8 @@
 # New
+* Bug: It seems that the game sometimes lags
+* Bug: It seems that the movement of the player is not as accurate as it was before
+* In the north of the world should be more winter towns
+
 
 
 # Now
