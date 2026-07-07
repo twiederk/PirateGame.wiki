@@ -1,4 +1,5 @@
 # New
+* Implement save and load of reveals minimap sectors
 * Analyse why the minimap reveals more than the viewport of the player displays
 * Place raiders evenly distributed across ProcGenWorld (see book Next Level)
 * Draw better graphic for corn, like in Dinojagd game
