@@ -1,4 +1,4 @@
-* run all test: `test_*.bat`. Tests: 59
+* run all test: `test_*.bat`. Tests: 80
 * all code committed and pushed to VCS
 * create [pull request](https://github.com/twiederk/PirateGame/pulls)
   * squash and merge pull request
