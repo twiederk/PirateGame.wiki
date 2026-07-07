@@ -1,4 +1,7 @@
 # New
+* Place raiders evenly distributed across ProcGenWorld (see book Next Level)
+* Draw better graphic for corn, like in Dinojagd game
+* Display info at `DebugScreen`. Number of towns, raiders, goods and number of simulation runs
 * Flowers grow only in grassland not in forest 
 * Provide prepared maps, like Franconia, Bavaria, Germany or Europe
 * ProcGenWorld width and height as export vars
