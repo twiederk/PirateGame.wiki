@@ -5,6 +5,7 @@
 * [x] Implement save and load of reveals minimap sectors
 * [x] Avoid spawning of raiders next to player at startup
 * [ ] Implement save and load of raiders
+* [ ] Hide Ship table when town offers no ships
 * [ ] Draw better graphic for corn, like in Dinojagd game
 
 
