@@ -5,11 +5,11 @@
 # Now
 * Use town names of Baroque period and
 * Play success sound when player achieves new rank, buys good or ship, collects fish
-* Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
 
 
 
 # Next
+* Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
 * Display info at `DebugScreen`. Number of towns, raiders, goods and number of simulation runs
 * Flowers grow only in grassland not in forest 
 * Place raiders evenly distributed across ProcGenWorld (see book Next Level)
