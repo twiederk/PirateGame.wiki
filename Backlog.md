@@ -5,6 +5,7 @@
 # Now
 * Use town names of Baroque period and
 * Play success sound when player achieves new rank, buys good or ship, collects fish
+* Add treasure
 
 
 
@@ -32,7 +33,6 @@
 * Join German game development community
 * Add application icon
 * Add battle system battle system (land and water)
-* Add treasure
 * Player starts in a town. Does the player need a home town?
 * When player starts in habor, it is ensured that he could by a ship.
 * Add Player.global_position and Player.tile_map_position to debug screen
