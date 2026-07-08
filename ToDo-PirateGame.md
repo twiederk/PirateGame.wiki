@@ -3,9 +3,9 @@
 ## Business
 * [x] More accurate minimap to revealed world map
 * [x] Implement save and load of reveals minimap sectors
-* [ ] Draw better graphic for corn, like in Dinojagd game
 * [ ] Analyse if raider can spawn next to the player
 * [ ] Implement save and load of raiders
+* [ ] Draw better graphic for corn, like in Dinojagd game
 
 
 
@@ -16,6 +16,7 @@
 
 
 # To-Dos
+* Yes, raiders and goods can spawn next to the player. Goods is ok, but raider should be outside of detection zone
 
 
 
