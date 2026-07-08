@@ -6,7 +6,7 @@
 * Use town names of Baroque period and
 * Play success sound when player achieves new rank, buys good or ship, collects fish
 * Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
-
+* 
 
 
 
@@ -59,6 +59,7 @@
 
 
 # Later
+* Bug: It seems that the game sometimes lags
 * In the north of the world should be more winter towns
 * Setting should be: This epoch is called the Baroque period (approx. 1600 to 1750), or more precisely, the Age of Absolutism.
 * Provide prepared maps, like Franconia, Bavaria, Germany or Europe
