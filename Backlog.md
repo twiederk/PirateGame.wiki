@@ -1,20 +1,9 @@
 # New
-* Bug: It seems that the game sometimes lags
-* Bug: It seems that the movement of the player is not as accurate as it was before
-* In the north of the world should be more winter towns
 
 
 
 # Now
-* ProcGenWorld width and height as export vars
-* TOWN_OFFSET = Vector2i(8, 8)
 * Use town names of Baroque period and
-* Replace ProcGenWorld.get_tile_size() with ProcGenWorld.TILE_SIZE
-* Draw better graphic for corn, like in Dinojagd game
-* Analyse if raider can spawn next to the player
-* Implement save and load of reveals minimap sectors
-* Implement save and load of raiders
-* Analyse why the minimap reveals more than the viewport of the player displays
 * Play success sound when player achieves new rank, buys good or ship, collects fish
 * Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
 
@@ -70,6 +59,7 @@
 
 
 # Later
+* In the north of the world should be more winter towns
 * Setting should be: This epoch is called the Baroque period (approx. 1600 to 1750), or more precisely, the Age of Absolutism.
 * Provide prepared maps, like Franconia, Bavaria, Germany or Europe
 * Add a storm which can hit the player (on sea and on land)
