@@ -13,7 +13,7 @@
 ## Technical
 * [ ] Analyse why the minimap reveals more than the viewport of the player displays
 * [x] Replace ProcGenWorld.get_tile_size() with ProcGenWorld.TILE_SIZE
-* [ ] TOWN_OFFSET = Vector2i(8, 8)
+* [x] TOWN_OFFSET = Vector2i(8, 8)
 
 
 
