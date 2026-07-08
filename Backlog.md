@@ -37,7 +37,6 @@
 * When player starts in habor, it is ensured that he could by a ship.
 * Add Player.global_position and Player.tile_map_position to debug screen
 * Create ShopMenu as part of Town to allow to by ships
-* Hide Ship table when town offers no ships
 * Generate background images for towns with AI
 * Habor and farm should have different images
 * Player moves slower through forest
