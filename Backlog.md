@@ -6,7 +6,6 @@
 * Use town names of Baroque period and
 * Play success sound when player achieves new rank, buys good or ship, collects fish
 * Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
-* 
 
 
 
