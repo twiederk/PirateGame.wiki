@@ -1,5 +1,5 @@
 # New
-
+* Target of the game is live the life of a trader in the Baroque epoch. The player can even die. He can continue the game as a child of him. Strokes of fate should cover his path of life.
 
 
 # Now
