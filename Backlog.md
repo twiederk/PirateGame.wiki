@@ -1,6 +1,6 @@
 # New
 * Target of the game is live the life of a trader in the Baroque epoch. The player can even die. He can continue the game as a child of him. Strokes of fate should cover his path of life.
-* Fill diary of player what has happend in his life. Events: born in start town, entered new town, received new title
+
 
 
 # Now
@@ -18,7 +18,7 @@
 
 
 # Next
-* Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
+* Fill diary of player what has happend in his life. Events: born in start town, entered new town, received new title* Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
 * Display info at `DebugScreen`. Number of towns, raiders, goods and number of simulation runs
 * Flowers grow only in grassland not in forest 
 * Place raiders evenly distributed across ProcGenWorld (see book Next Level)
