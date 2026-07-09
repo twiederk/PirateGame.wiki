@@ -1,18 +1,20 @@
 # Requirements
 
 ## Business
-* [x] More accurate minimap to revealed world map
-* [x] Implement save and load of reveals minimap sectors
-* [x] Avoid spawning of raiders next to player at startup
-* [x] Hide Ship table when town offers no ships
-* [x] Implement save and load of raiders
-* [x] Draw better graphic for corn, like in Dinojagd game
+* [ ] Use town names of Baroque period
+* [ ] Play success sound when player achieves new rank, buys good or ship, collects fish
+* [ ] Add treasure
+  * Player can carry only on treasure map
+  * Treasure maps can be bought in towns
+  * Treasure map shows part of minimap with red cross at treasure location
+  * Treasure map is displayed in inventory screen
+  * New treasure scene needed with Area2D which can be entered and exited by the player. When entered and 'S' is presse the treasure is found => Message with money, maybe new title
+  * Load and save treasure locations and treasure maps
 
 
 
 ## Technical
-* [x] Replace ProcGenWorld.get_tile_size() with ProcGenWorld.TILE_SIZE
-* [x] TOWN_OFFSET = Vector2i(8, 8)
+
 
 
 
