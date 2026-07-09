@@ -1,11 +1,3 @@
-
-
-# Thoughts
-- Can I draw a pirate vessel in Pixel Art?
-- Play a paper prototype
-- Check Sid Meiers Pirates
-- Talk with AI
-
 # Specs
 - Ship sails on sea between island and land
 - Ships battle with other ships
@@ -53,15 +45,3 @@
 ## Quests
 - Find treasure maps which lead to treasure islands
 - Free/Capture a person/ship/city/location
-
-## Technical
-- Use Example Mapping
-- Try out EXACT coding
-- Use procedural content generation
-  - grammer (Chapter 3, [tracery](https://github.com/galaxykate/tracery))
-- Map generation
-  - https://www.redblobgames.com/
-  - https://watabou.itch.io/
-  - Procedural Maps with Multiple Biomes
-  - Godot 4 TileMap Terrains & Autotiling
-  - [Godot 4 TileMap Tutorial Playlist](https://www.youtube.com/watch?v=G6TC6ukmSc4&list=PLqd33NMgrBvMHDiiLru9MmaPjaXZiqnTr)
