@@ -1,3 +1,9 @@
+# Goal of game
+* Live the life of a trader in the Baroque epoch.
+* The player can even die. He can continue the game as a child of him.
+* Strokes of fate should cover his path of life.
+
+
 # Specs
 - Ship sails on sea between island and land
 - Ships battle with other ships
