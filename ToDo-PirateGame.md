@@ -7,7 +7,7 @@
   * [ ] collects fish
   * [ ] got caught by raider
 * [ ] Add treasure
-  * Player can carry only on treasure map
+  * Player can carry only one treasure map
   * Treasure maps can be bought in towns
   * Treasure map shows part of minimap with red cross at treasure location
   * Treasure map is displayed in inventory screen
