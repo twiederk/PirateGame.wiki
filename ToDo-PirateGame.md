@@ -2,7 +2,10 @@
 
 ## Business
 * [ ] Use town names of Baroque period
-* [ ] Play success sound when player achieves new rank, buys good or ship, collects fish
+* [ ] Play success sound when player
+  * [x] achieves new rank
+  * [ ] collects fish
+  * [ ] got caught by raider
 * [ ] Add treasure
   * Player can carry only on treasure map
   * Treasure maps can be bought in towns
