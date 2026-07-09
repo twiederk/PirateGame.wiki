@@ -1,18 +1,9 @@
 # New
-* Target of the game is live the life of a trader in the Baroque epoch. The player can even die. He can continue the game as a child of him. Strokes of fate should cover his path of life.
+
 
 
 
 # Now
-* Use town names of Baroque period
-* Play success sound when player achieves new rank, buys good or ship, collects fish
-* Add treasure
-  * Player can carry only on treasure map
-  * Treasure maps can be bought in towns
-  * Treasure map shows part of minimap with red cross at treasure location
-  * Treasure map is displayed in inventory screen
-  * New treasure scene needed with Area2D which can be entered and exited by the player. When entered and 'S' is presse the treasure is found => Message with money, maybe new title
-  * Load and save treasure locations and treasure maps
 
 
 
