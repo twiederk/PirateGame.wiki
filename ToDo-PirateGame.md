@@ -6,7 +6,7 @@
 * [x] Avoid spawning of raiders next to player at startup
 * [x] Hide Ship table when town offers no ships
 * [x] Implement save and load of raiders
-* [ ] Draw better graphic for corn, like in Dinojagd game
+* [x] Draw better graphic for corn, like in Dinojagd game
 
 
 
