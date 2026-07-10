@@ -22,7 +22,7 @@
 
 
 # To-Dos
-
+* Generate minimap only once
 
 
 
