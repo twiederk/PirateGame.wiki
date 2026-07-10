@@ -30,6 +30,7 @@
 * get proper region for treasure map
 * Delete treasure map when treasure is found
 * save and load treasure
+* Hide treasure map row in `InventoryScreen` when player has no treasure map
 
 
 
