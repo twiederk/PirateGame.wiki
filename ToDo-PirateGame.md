@@ -6,6 +6,7 @@
   * [x] achieves new rank
   * [ ] collects fish
   * [ ] got caught by raider
+  * [ ] found treasure
 * [ ] Add treasure
   * [x] Player can carry only one treasure map
   * [x] New treasure scene needed with Area2D which can be entered and exited by the player.
