@@ -27,7 +27,6 @@
 * Should player reference only treasure map/image/texture, instead of whole treasure
 * save and load treasure
 * Generate minimap only once
-* Check if sound is played for ⛔ rank_promotion, ✅ good_pickup, ⛔ treasure_pickup and ✅ raider_catch
 * Different sound files for good_pickup, treasure_pickup and raider_catch
 
 
