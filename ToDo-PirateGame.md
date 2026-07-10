@@ -2,12 +2,12 @@
 
 ## Business
 * [x] Use town names of Baroque period
-* [ ] Play success sound when player
+* [x] Play success sound when player
   * [x] achieves new rank
-  * [ ] collects fish
-  * [ ] got caught by raider
-  * [ ] found treasure
-* [ ] Add treasure
+  * [x] collects fish
+  * [x] got caught by raider
+  * [x] found treasure
+* [] Add treasure
   * [x] Player can carry only one treasure map
   * [x] New treasure scene needed with Area2D which can be entered and exited by the player.
   * [x] When entered and 'S' is presse the treasure is found
@@ -15,8 +15,7 @@
   * [x] Treasure maps can be bought in towns
   * [x] Treasure map shows part of minimap with red cross at treasure location
   * [x] Treasure map is displayed in inventory screen
-  * [ ] Load and save treasure locations and treasure maps
-
+ 
 
 
 ## Technical
@@ -25,9 +24,6 @@
 
 
 # To-Dos
-* save and load treasure
-* Generate minimap only once
-* Different sound files for good_pickup, treasure_pickup and raider_catch
 
 
 
