@@ -1,4 +1,6 @@
 # New
+* Bug: Towns can be generated on mountain/cliff
+* Code of `ProcGenWorld.generate_*` methods can be moved to `Generator*` classes
 
 
 
