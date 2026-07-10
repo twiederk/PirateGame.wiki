@@ -1,5 +1,6 @@
 # New
-* Bug: Towns can be generated on mountain/cliff
+* Bug: Towns can span on mountain/cliff
+* Bug: Raider can span on mountain/cliff
 * Code of `ProcGenWorld.generate_*` methods can be moved to `Generator*` classes
 * Special treasures like: Stadtzepter von Hamburg, which must be brought to specific town
 
