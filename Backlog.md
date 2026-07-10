@@ -1,4 +1,6 @@
 # New
+* save and load treasure
+* Generate minimap only once
 * Treasure maps should not be available in every town
 * When to regenerate treasure maps?
 * Bug: Towns can span on mountain/cliff
