@@ -27,7 +27,6 @@
 * Delete treasure when it is found
 * Generate minimap only once
 * save and load treasure
-* Use numberformat to display gold in message
 * Different sound files for good_pickup, treasure_pickup and raider_catch
 
 
