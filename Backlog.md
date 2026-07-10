@@ -1,4 +1,6 @@
 # New
+* Treasure maps should not be available in every town
+* When to regenerate treasure maps?
 * Bug: Towns can span on mountain/cliff
 * Bug: Raider can span on mountain/cliff
 * Code of `ProcGenWorld.generate_*` methods can be moved to `Generator*` classes
