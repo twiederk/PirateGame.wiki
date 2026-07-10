@@ -31,6 +31,7 @@
 * keep treasure location away from world borders
 * Delete treasure map when treasure is found
 * save and load treasure
+* Different sound files for good_pickup, treasure_pickup and raider_catch
 
 
 
