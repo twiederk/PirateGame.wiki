@@ -24,7 +24,6 @@
 
 
 # To-Dos
-* Should player reference only treasure map/image/texture, instead of whole treasure
 * save and load treasure
 * Generate minimap only once
 * Different sound files for good_pickup, treasure_pickup and raider_catch
