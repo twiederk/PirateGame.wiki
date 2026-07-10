@@ -24,13 +24,10 @@
 
 
 # To-Dos
-* Random price (100 - 1.000)
-* Random value (1.000 - 10.000)
-* Distance from world border: TREASURE_MAP_SIZE * 0.5
+* Delete treasure when it is found
 * Generate minimap only once
-* keep treasure location away from world borders
-* Delete treasure map when treasure is found
 * save and load treasure
+* Use numberformat to display gold in message
 * Different sound files for good_pickup, treasure_pickup and raider_catch
 
 
