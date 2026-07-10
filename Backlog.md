@@ -35,7 +35,7 @@
 * Towns could build own buildings based on there goods, involving the city to next level
 * The player can buy horse, horse and cart to move faster and carry more
 * Bug: When game is loaded a promotion message based on gold is displayed
-* Join German game development community
+* Join German game development community (check [Godot Forum](https://forum.godotengine.org/))
 * Add application icon
 * Add battle system battle system (land and water)
 * Player starts in a town. Does the player need a home town?
