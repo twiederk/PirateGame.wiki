@@ -24,6 +24,9 @@
 
 
 # To-Dos
+* Random price (100 - 1.000)
+* Random value (1.000 - 10.000)
+* Distance from world border: TREASURE_MAP_SIZE * 0.5
 * Generate minimap only once
 * keep treasure location away from world borders
 * Delete treasure map when treasure is found
