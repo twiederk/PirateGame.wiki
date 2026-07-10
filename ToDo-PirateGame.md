@@ -12,7 +12,7 @@
   * [x] When entered and 'S' is presse the treasure is found
   * [x] Display message when treasue if found
   * [x] Treasure maps can be bought in towns
-  * [ ] Treasure map shows part of minimap with red cross at treasure location
+  * [x] Treasure map shows part of minimap with red cross at treasure location
   * [x] Treasure map is displayed in inventory screen
   * [ ] Load and save treasure locations and treasure maps
 
@@ -25,8 +25,9 @@
 
 # To-Dos
 * Should player reference only treasure map/image/texture, instead of whole treasure
-* Generate minimap only once
 * save and load treasure
+* Generate minimap only once
+* Check if sound is played for rank_promotion, good_pickup, treasure_pickup and raider_catch
 * Different sound files for good_pickup, treasure_pickup and raider_catch
 
 
