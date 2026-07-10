@@ -24,7 +24,7 @@
 
 
 # To-Dos
-* Delete treasure when it is found
+* Should player reference only treasure map/image/texture, instead of whole treasure
 * Generate minimap only once
 * save and load treasure
 * Different sound files for good_pickup, treasure_pickup and raider_catch
