@@ -24,7 +24,6 @@
 
 
 # To-Dos
-* Check how large the collision shape of the treasure is (activate show collision shapes)
 * Test game with 1024x768 world
 * Should player reference only treasure map/image/texture, instead of whole treasure
 * save and load treasure
