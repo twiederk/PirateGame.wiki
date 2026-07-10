@@ -1,4 +1,5 @@
 # New
+* Cities should not spawn at edge of world
 * save and load treasure
 * Generate minimap only once
 * Treasure maps should not be available in every town
