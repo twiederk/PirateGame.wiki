@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [ ] Use town names of Baroque period
+* [x] Use town names of Baroque period
 * [ ] Play success sound when player
   * [x] achieves new rank
   * [ ] collects fish
