@@ -23,6 +23,12 @@
 
 # To-Dos
 * Generate minimap only once
+* Fix streching of treasure map on inventory screen
+* Allow to by treasure map in `TownMenu`
+* Treasure needs to be active to be found
+* get proper region for treasure map
+* Delete treasure map when treasure is found
+* save and load treasure
 
 
 
