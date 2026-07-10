@@ -25,8 +25,7 @@
 
 # To-Dos
 * Generate minimap only once
-* Treasure needs to be active to be found
-* get proper region for treasure map
+* keep treasure location away from world borders
 * Delete treasure map when treasure is found
 * save and load treasure
 
