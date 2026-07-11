@@ -6,7 +6,7 @@
 
 
 ## Technical
-* [ ] Generate minimap only once
+* [x] Generate minimap only once
 
 
 
