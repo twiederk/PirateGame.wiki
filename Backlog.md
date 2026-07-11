@@ -1,4 +1,5 @@
 # New
+* Treasure map can be of different size
 * Cities should not spawn at edge of world
 * save and load treasure
 * Generate minimap only once
