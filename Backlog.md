@@ -3,9 +3,6 @@
 
 
 # Now
-* save and load treasure
-* Generate minimap only once
-
 
 
 
