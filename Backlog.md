@@ -38,9 +38,9 @@
 * Add application icon
 * Add battle system battle system (land and water)
 * Player starts in a town. Does the player need a home town?
-* When player starts in habor, it is ensured that he could by a ship.
+* When player starts in habor, it is ensured that he could buy a ship.
 * Add Player.global_position and Player.tile_map_position to debug screen
-* Create ShopMenu as part of Town to allow to by ships
+* Create ShopMenu as part of Town to allow to buy ships
 * Generate background images for towns with AI
 * Habor and farm should have different images
 * Player moves slower through forest
@@ -82,7 +82,6 @@
   * Großadmiral -> mehrere Schiffe / Flotte
 * Use only one tileset for all terrains (see [
 Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.youtube.com/watch?v=qqBhzkUiIKM))
-* Add fog of war
 * Replace Town_Menu with real town map
 * Add more place to explore on map (treasure, cities of different size, ancient sites, lost places)
 * Add NPC player which also journey in the world and get titles. They compete with the player for titles.
