@@ -1,24 +1,22 @@
 # New
-* Treasure map can be of different size
-* Cities should not spawn at edge of world
-* save and load treasure
-* Generate minimap only once
-* Treasure maps should not be available in every town
-* When to regenerate treasure maps?
-* Bug: Towns can span on mountain/cliff
-* Bug: Raider can span on mountain/cliff
-* Code of `ProcGenWorld.generate_*` methods can be moved to `Generator*` classes
-* Special treasures like: Stadtzepter von Hamburg, which must be brought to specific town
-* Display wait animation during world generation
 
 
 
 # Now
+* save and load treasure
+* Generate minimap only once
 
 
 
 
 # Next
+* Cities should not spawn at edge of world
+* Treasure maps should not be available in every town
+* When to regenerate treasure maps?
+* Bug: Towns can span on mountain/cliff
+* Bug: Raider can span on mountain/cliff
+* Code of `ProcGenWorld.generate_*` methods can be moved to `Generator*` classes
+* Treasure map can be of different size
 * Fill diary of player what has happend in his life. Events: born in start town, entered new town, received new title* Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
 * Display info at `DebugScreen`. Number of towns, raiders, goods and number of simulation runs
 * Flowers grow only in grassland not in forest 
@@ -66,6 +64,8 @@
 
 
 # Later
+* Special treasures like: Stadtzepter von Hamburg, which must be brought to specific town
+* Display wait animation during world generation
 * Bug: It seems that the game sometimes lags
 * In the north of the world should be more winter towns
 * Setting should be: This epoch is called the Baroque period (approx. 1600 to 1750), or more precisely, the Age of Absolutism.
