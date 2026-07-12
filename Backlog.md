@@ -3,6 +3,10 @@
 
 
 # Now
+* Bug: At border of map player can sail into forest, because grass tiles are directly at the coast
+* Bug: Towns can span on mountain/cliff
+* Bug: Raider can span on mountain/cliff
+* Bug: More than one town can be in same location
 
 
 
@@ -16,14 +20,6 @@
 * Improve collision of tiles for coast
 * The collision sprite of the ship doesn't match the sprite of the player
 * Bug: When coast is north the player can't disembark ship
-* Bug: At border of map player can sail into forest, because grass tiles are directly at the coast
-* Bug: Towns can span on mountain/cliff
-* Bug: Raider can span on mountain/cliff
-* Bug: More than one town can be in same location
-* Treasure map can be of different size
-* Treasure maps should not be available in every town
-* When to regenerate treasure maps?
-* Code of `ProcGenWorld.generate_*` methods can be moved to `Generator*` classes
 * Display info at `DebugScreen`. Number of towns, raiders, goods and number of simulation runs
 * Add Player.global_position and Player.tile_map_position to `DebugScreen`
 * Add more place to explore on map (treasure, cities of different size, ancient sites, lost places)
