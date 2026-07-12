@@ -1,10 +1,13 @@
 # Requirements
 
 ## Business
-
+* [ ] Treasure map can be of different size
+* [ ] Treasure maps should not be available in every town
+* [ ] When to regenerate treasure maps?
 
 
 ## Technical
+* [ ] Code of `ProcGenWorld.generate_*` methods can be moved to `Generator*` classes
 
 
 
