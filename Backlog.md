@@ -7,73 +7,71 @@
 
 
 # Next
-* Cities should not spawn at edge of world
-* Treasure maps should not be available in every town
-* When to regenerate treasure maps?
-* Bug: Towns can span on mountain/cliff
-* Bug: Raider can span on mountain/cliff
-* Code of `ProcGenWorld.generate_*` methods can be moved to `Generator*` classes
-* Treasure map can be of different size
-* Fill diary of player what has happend in his life. Events: born in start town, entered new town, received new title* Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
-* Display info at `DebugScreen`. Number of towns, raiders, goods and number of simulation runs
 * Flowers grow only in grassland not in forest 
 * Place raiders evenly distributed across ProcGenWorld (see book Next Level)
-* Add animation of shaking trees when player moves through forest
+* Cities should not spawn at edge of world
 * Add border of water around world
+* Improve drawing of tiles for coast
+* Add new Mine in mountains as new town
 * Improve collision of tiles for coast
+* The collision sprite of the ship doesn't match the sprite of the player
 * Bug: When coast is north the player can't disembark ship
-* Add Town.stock_limit
+* Bug: At border of map player can sail into forest, because grass tiles are directly at the coast
+* Bug: Towns can span on mountain/cliff
+* Bug: Raider can span on mountain/cliff
+* Bug: More than one town can be in same location
+* Treasure map can be of different size
+* Treasure maps should not be available in every town
+* When to regenerate treasure maps?
+* Code of `ProcGenWorld.generate_*` methods can be moved to `Generator*` classes
+* Display info at `DebugScreen`. Number of towns, raiders, goods and number of simulation runs
+* Add Player.global_position and Player.tile_map_position to `DebugScreen`
+* Add more place to explore on map (treasure, cities of different size, ancient sites, lost places)
 * The player can add buildings to a town (Kontor, Kirche, Kathedrale, Dom, Rathaus, ...).
   * Adding buildings increases the rank of the player.
   * The player can increase the size of the city by adding buildings
 * Add Titles based on buildings: Herr, Baron, Graf, Fürst, Großfürst, Kurfürst, König 
+* The player can buy horse, horse and cart to move faster and carry more
 * Allow to buy wagons to increase capacity of player
 * Support smaller and larger towns. Later towns have more goods to trade and their sprite has more houses
-* Display visited towns differently on minimap, maybe with name
-* Bug: At border of map player can sail into forest, because grass tiles are directly at the coast
 * Towns could build own buildings based on there goods, involving the city to next level
-* The player can buy horse, horse and cart to move faster and carry more
-* Bug: When game is loaded a promotion message based on gold is displayed
-* Join German game development community (check [Godot Forum](https://forum.godotengine.org/))
-* Add application icon
-* Add battle system battle system (land and water)
+* Habor and farm should have different images
+* Add Town.stock_limit
+* Create ShopMenu as part of Town to allow to buy ships
 * Player starts in a town. Does the player need a home town?
 * When player starts in habor, it is ensured that he could buy a ship.
-* Add Player.global_position and Player.tile_map_position to debug screen
-* Create ShopMenu as part of Town to allow to buy ships
-* Generate background images for towns with AI
-* Habor and farm should have different images
-* Player moves slower through forest
-* Search for websites which offer AI to create content for games like images, sprite sheets, etc.
-* Display sound when displaying  message in TownMenu
-* Publish game on Stream
 * The Kontor allows the player to store goods
-* Cover Trading.simulation with unit tests
-* The collision sprite of the ship doesn't match the sprite of the player
-* Improve drawing of tiles for coast
-* Add new Mine in mountains as new town
-* Bug: More than one town can be in same location
+* Generate background images for towns with AI
+* Family history/background
+* The player should die
+* Fill diary of player what has happend in his life. Events: born in start town, entered new town, received new title* Everyone moves slower (Reduce speed of Player, Boat, Ship, Raider)
 * Add day and night cycle. At night the player can't see where to travel, but towns and other caravans can have lights.
-* Add page to display game controls (ESC -> quit; E -> board/disemark ship, w/a/s/d and arrow key for movement)
-* How large must the noise texture be?
-* Create claude structure and files
-
-
-
-# Later
 * Special treasures like: Stadtzepter von Hamburg, which must be brought to specific town
-* Display wait animation during world generation
-* Bug: It seems that the game sometimes lags
 * In the north of the world should be more winter towns
 * Setting should be: This epoch is called the Baroque period (approx. 1600 to 1750), or more precisely, the Age of Absolutism.
 * Provide prepared maps, like Franconia, Bavaria, Germany or Europe
 * Add a storm which can hit the player (on sea and on land)
 * Add natural disasters like earth quake and flood, which can change the world map
 * Add desasters for cities like disease
-* Smaller ships decade faster
+* Add application icon
+* Join German game development community (check [Godot Forum](https://forum.godotengine.org/))
+* Publish game on Stream
+* Search for websites which offer AI to create content for games like images, sprite sheets, etc.
+* Display sound when displaying  message in TownMenu
+* Cover Trading.simulation with unit tests
+* Add page to display game controls (ESC -> quit; E -> board/disemark ship, w/a/s/d and arrow key for movement)
 * Support German and English
-* The player should die
-* Family history/background
+
+
+
+# Later
+* Add animation of shaking trees when player moves through forest
+* Display visited towns differently on minimap, maybe with name
+* Player moves slower through forest
+* Add battle system battle system (land and water)
+* Display wait animation during world generation
+* Bug: It seems that the game sometimes lags
+* Smaller ships decade faster
 * Add more ships and titles
   * Kapitän -> Schaluppe
   * Kapitän zur See -> Brigantine
@@ -83,7 +81,5 @@
 * Use only one tileset for all terrains (see [
 Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.youtube.com/watch?v=qqBhzkUiIKM))
 * Replace Town_Menu with real town map
-* Add more place to explore on map (treasure, cities of different size, ancient sites, lost places)
 * Add NPC player which also journey in the world and get titles. They compete with the player for titles.
 * Add rivers
-* Use own terrains from other games
