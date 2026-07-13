@@ -12,14 +12,14 @@
 
 
 # To-Dos
-* GoodsGenerator
+* [x] GoodsGenerator
 * TreasuresGenerator
 * RaidersGenerator
 * TownsGenerator
 * Build generator next to existing methods
 * Basic Generator class?
 * What data is really needed by the Generator? Keep arguments precise and small
-
+* Remove export vars and const from ProcGenWorld, which moved to *Generator
 
 
 
