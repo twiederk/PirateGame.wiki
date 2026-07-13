@@ -12,12 +12,7 @@
 
 
 # To-Dos
-* Create three TreasureResources
-  * common, rare, very rare
-  * 100x100, 75x75, 50x50
-  * Lowest to highest price
-  * Lowest to highest reward
-* Generate treasure map creates different TreasureResources and give it to towns
+* `ProcGenWorld` save and load must be updated for town.treasure
 
 
 
