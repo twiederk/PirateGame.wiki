@@ -13,6 +13,9 @@
 
 # To-Dos
 * `ProcGenWorld` save and load must be updated for town.treasure
+* Player needs hint where to find next treasure map
+* Rename game to treasure hunt
+* @export var of TreasureResource must contain the real values
 
 
 
