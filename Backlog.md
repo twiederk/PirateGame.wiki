@@ -1,4 +1,6 @@
 # New
+* Player needs hint where to find next treasure map
+* Rename game to treasure hunt
 
 
 
