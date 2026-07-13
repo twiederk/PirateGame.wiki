@@ -1,13 +1,10 @@
 # Requirements
 
 ## Business
-* [x] Treasure map can be of different size
-* [x] Treasure maps should not be available in every town
-* [x] Add treasure generation to simulation
+
 
 
 ## Technical
-* [x] Code of `ProcGenWorld.generate_*` methods can be moved to `Generator*` classes
 
 
 
