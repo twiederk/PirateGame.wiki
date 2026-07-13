@@ -13,7 +13,6 @@
 
 # To-Dos
 * `ProcGenWorld` save and load must be updated for town.treasure
-* @export var of TreasureResource must contain the real values
 
 
 
