@@ -12,10 +12,10 @@
 
 
 # To-Dos
-* GoodGenerator
-* TreasureGenerator
-* RaiderGenerator
-* TownGenerator
+* GoodsGenerator
+* TreasuresGenerator
+* RaidersGenerator
+* TownsGenerator
 * Build generator next to existing methods
 * Basic Generator class?
 * What data is really needed by the Generator? Keep arguments precise and small
