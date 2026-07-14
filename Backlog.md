@@ -70,8 +70,6 @@
   * Flottenkapitän -> Fregatte
   * Admiral -> Linienschiff
   * Großadmiral -> mehrere Schiffe / Flotte
-* Use only one tileset for all terrains (see [
-Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.youtube.com/watch?v=qqBhzkUiIKM))
 * Replace Town_Menu with real town map
 * Add NPC player which also journey in the world and get titles. They compete with the player for titles.
 * Add rivers
