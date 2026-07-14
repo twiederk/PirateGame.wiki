@@ -1,5 +1,5 @@
 # New
-
+* Ensure that starting position is inside of world margin
 
 
 
@@ -75,3 +75,4 @@ Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.yout
 * Replace Town_Menu with real town map
 * Add NPC player which also journey in the world and get titles. They compete with the player for titles.
 * Add rivers
+* Add border of water around world
