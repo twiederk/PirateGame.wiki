@@ -1,10 +1,10 @@
 # New
-* Ensure that starting position is inside of world margin
 
 
 
 # Now
-
+* Ensure that starting position is inside of world margin
+* [ ] Use only one tileset for all terrains (see [Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.youtube.com/watch?v=qqBhzkUiIKM)) to avoid overlapping arrays
 
 
 
