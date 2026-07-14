@@ -17,7 +17,14 @@
 
 
 # To-Dos
-
+* Towns
+  * Spawn away from border
+  * Spawn on different place than other
+  * Spawn in sand, grass or plain
+* Raiders
+  * Spawn away from border
+  * Spawn on different place than other
+  * Spawn in sand, grass or plain
 
 
 
