@@ -2,8 +2,7 @@
 
 ## Business
 * [ ] Player needs hint where to find next treasure map
-* [ ] Add border of water around world
-* [ ] Bug: At border of map player can sail into forest, because grass tiles are directly at the coast
+* [x] Add margin to world
 * [x] Cities should not spawn at edge of world
 * [x] Bug: Towns can span on mountain/cliff
 * [x] Bug: More than one town can be in same location
