@@ -1,7 +1,7 @@
 # Requirements
 
 ## Business
-* [ ] Player needs hint where to find next treasure map
+* [x] Player needs hint where to find next treasure map
 * [x] Add margin to world
 * [x] Cities should not spawn at edge of world
 * [x] Bug: Towns can span on mountain/cliff
@@ -16,15 +16,6 @@
 
 
 # To-Dos
-* Add `ProgGenWorld.get_towns_with_treasure`
-* Add `towns_with_treasure` to `TownMenu.init` as parameter
-* When the town has treasure nothing has to be changed in `TownMenu`
-* When the town has no treasure. Select the nearest town out of `towns_with_treasure`
-* When `nearest_town_with_treasure` is already visited set text of treasure_hint_label to: "In `nearest_town_with_treasure.name` verkaufen sie eine Schatzkarte.
-* When `nearest_town_with_treasure` is not visited, determine the cardinal direction based on the degrees of the direction vector (north, northeast, east, sountheast, south, southwest, west or northwest. Set the text of treasure_hint_label to "In einer Stadt im `cardinal direction` verkaufen sie eine Schatzkarte.
-* Based on the treasure_resource of the treasure of the city it can also be written:
-  * common: ...verkaufen sie eine Schatzekarte...
-  * rare: ...verkaufen sie eine seltene Schatzekarte...
-  * very rafe: ...verkaufen sie eine sehr seltene Schatzekarte...
+
 
 
