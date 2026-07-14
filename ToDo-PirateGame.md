@@ -17,14 +17,9 @@
 
 
 # To-Dos
-* Towns
-  * Spawn away from border
-  * Spawn on different place than other
-  * Spawn in sand, grass or plain
-* Raiders
-  * Spawn away from border
-  * Spawn on different place than other
-  * Spawn in sand, grass or plain
+* In `ProcGenWorld.generate_world` fill arrays first and then fille the tilemap layers
+* Add field/farm array
+* Use only one tileset for all terrains (see [Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.youtube.com/watch?v=qqBhzkUiIKM)) to avoid overlapping arrays
 
 
 
