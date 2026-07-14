@@ -12,7 +12,7 @@
 
 
 ## Technical
-* [ ] Update batch commands to Godot 4.7
+* [x] Update batch commands to Godot 4.7
 * [ ] Bug: `ProcGenWorld.get_raiders` reports nodes exit as children of node `ProcGenWorld.raiders` which are not of type `Raider`. Added `print` statements to get more information. Suggestion it is part of the `FightCloud` animation.
 
 
