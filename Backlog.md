@@ -6,16 +6,16 @@
 * Everything which spawns needs to be inside the world margins (`ProcGenWorld.WORLD_MARGIN`)
 * Ensure that starting position is inside of world margin
 * Use only one tileset for all terrains (see [Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.youtube.com/watch?v=qqBhzkUiIKM)) to avoid overlapping arrays
+* Improve collision of tiles for coast
+* The collision sprite of the ship doesn't match the sprite of the player
+* Bug: When coast is north the player can't disembark ship
+* Improve drawing of tiles for coast
 
 
 
 # Next
 * Place raiders evenly distributed across ProcGenWorld (see book Next Level)
-* Improve drawing of tiles for coast
 * Add new Mine in mountains as new town
-* Improve collision of tiles for coast
-* The collision sprite of the ship doesn't match the sprite of the player
-* Bug: When coast is north the player can't disembark ship
 * Display info at `DebugScreen`. Number of towns, raiders, goods and number of simulation runs
 * Add Player.global_position and Player.tile_map_position to `DebugScreen`
 * Add more place to explore on map (treasure, cities of different size, ancient sites, lost places)
