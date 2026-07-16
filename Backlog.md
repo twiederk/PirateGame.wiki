@@ -1,5 +1,8 @@
 # New
-
+* Generate ideas about things/dangers which can happen during a treasure chase. Ask AI about it. 
+* Divide the world by climate zones
+  * Add desert. The player can be attacked by giant worms in desert.
+* Remove/Disable Zoom feature. Maybe only allow it for debugging.
 
 
 # Now
