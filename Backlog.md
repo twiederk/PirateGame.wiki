@@ -8,7 +8,6 @@
 # Now
 * Everything which spawns needs to be inside the world margins (`ProcGenWorld.WORLD_MARGIN`)
 * Ensure that starting position is inside of world margin
-* Use only one tileset for all terrains (see [Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.youtube.com/watch?v=qqBhzkUiIKM)) to avoid overlapping arrays
 * Improve collision of tiles for coast
 * The collision sprite of the ship doesn't match the sprite of the player
 * Bug: When coast is north the player can't disembark ship
@@ -60,6 +59,7 @@
 
 
 # Later
+* Use only one tileset for all terrains (see [Godot 4 TileMap Tutorial Ep 10 | Advance Terrains in Godot 4.3](https://www.youtube.com/watch?v=qqBhzkUiIKM)) to avoid overlapping arrays
 * Rename game to treasure hunt
 * Add animation of shaking trees when player moves through forest
 * Display visited towns differently on minimap, maybe with name
