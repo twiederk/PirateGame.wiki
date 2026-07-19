@@ -1,21 +1,13 @@
 # New
-* Generate ideas about things/dangers which can happen during a treasure chase. Ask AI about it. 
-* Divide the world by climate zones
-  * Add desert. The player can be attacked by giant worms in desert.
-* Remove/Disable Zoom feature. Maybe only allow it for debugging.
 
 
 # Now
-* Everything which spawns needs to be inside the world margins (`ProcGenWorld.WORLD_MARGIN`)
-* Ensure that starting position is inside of world margin
-* Improve collision of tiles for coast
-* The collision sprite of the ship doesn't match the sprite of the player
-* Bug: When coast is north the player can't disembark ship
 * Improve drawing of tiles for coast
 
 
-
 # Next
+* Divide the world by climate zones
+  * Add desert. The player can be attacked by giant worms in desert.
 * Place raiders evenly distributed across ProcGenWorld (see book Next Level)
 * Add new Mine in mountains as new town
 * Display info at `DebugScreen`. Number of towns, raiders, goods and number of simulation runs
