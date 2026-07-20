@@ -1,5 +1,5 @@
 # New
-
+* Add danger which stays at a point and follows the player inside a specific area, like bat in ActionRPG
 
 # Now
 * Improve drawing of tiles for coast
