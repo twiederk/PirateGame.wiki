@@ -1,5 +1,6 @@
 # New
 * Add danger which stays at a point and follows the player inside a specific area, like bat in ActionRPG
+* How to simulate that travelling between cities in the Baroque epoch to long and was dangerous. Simulating every day and night is to detailed, it would also require to add every small village that the player is save at night. But having some kind of day and night change would be nice to give the player some feeling of the passing time.
 
 # Now
 * Improve drawing of tiles for coast
